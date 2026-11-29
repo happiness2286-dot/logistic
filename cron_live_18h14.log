@@ -360172,3 +360172,174 @@ e 671
 [2026-11-28 18:31:01] HOÀN TẤT PHIÊN GIÁM SÁT LIVE XSMB HÔM NAY!
 [2026-11-28 18:31:01] ======================================================================
 
+[2026-11-29 18:14:01] ======================================================================
+[2026-11-29 18:14:01] BẮT ĐẦU CHU TRÌNH GIÁM SÁT LIVE TRỰC TIẾP XSMB (18H14)
+[2026-11-29 18:14:01] ======================================================================
+[2026-11-29 18:14:02] -> KHỞI ĐỘNG TIẾN TRÌNH LIVE: Logic_G1_G5 (Thư mục: E:\DONG BO\New Ha GCCK\Năm 2026\Dự Án AI_ Antigravity\Logic)
+[2026-11-29 18:14:02] -> KHỞI ĐỘNG TIẾN TRÌNH LIVE: Radar_Scanner (Thư mục: E:\DONG BO\New Ha GCCK\Năm 2026\Dự Án AI_ Antigravity\Logic)
+[2026-11-29 18:22:50] [Radar_Scanner] [*] Bắt đầu radar live polling mỗi 8 giây (Thời lượng tối đa: Vô hạns)...
+[2026-11-29 18:22:50] [Radar_Scanner] [18:14:05] Đã cập nhật live_radar_state.json: 0/19 giải | Bạch Thủ: 32 (Lót lộn: 23) | Tứ Thủ: ['32', '25', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:14:15] Đã cập nhật live_radar_state.json: 0/19 giải | Bạch Thủ: 32 (Lót lộn: 23) | Tứ Thủ: ['32', '25', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:14:24] Đã cập nhật live_radar_state.json: 0/19 giải | Bạch Thủ: 32 (Lót lộn: 23) | Tứ Thủ: ['32', '25', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:14:36] Đã cập nhật live_radar_state.json: 0/19 giải | Bạch Thủ: 32 (Lót lộn: 23) | Tứ Thủ: ['32', '25', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:14:45] Đã cập nhật live_radar_state.json: 0/19 giải | Bạch Thủ: 32 (Lót lộn: 23) | Tứ Thủ: ['32', '25', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:14:54] Đã cập nhật live_radar_state.json: 0/19 giải | Bạch Thủ: 32 (Lót lộn: 23) | Tứ Thủ: ['32', '25', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:15:03] Đã cập nhật live_radar_state.json: 0/19 giải | Bạch Thủ: 32 (Lót lộn: 23) | Tứ Thủ: ['32', '25', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:15:12] Đã cập nhật live_radar_state.json: 0/19 giải | Bạch Thủ: 32 (Lót lộn: 23) | Tứ Thủ: ['32', '25', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:15:22] Đã cập nhật live_radar_state.json: 0/19 giải | Bạch Thủ: 32 (Lót lộn: 23) | Tứ Thủ: ['32', '25', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:15:31] Đã cập nhật live_radar_state.json: 0/19 giải | Bạch Thủ: 32 (Lót lộn: 23) | Tứ Thủ: ['32', '25', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:15:40] Đã cập nhật live_radar_state.json: 0/19 giải | Bạch Thủ: 32 (Lót lộn: 23) | Tứ Thủ: ['32', '25', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:15:50] Đã cập nhật live_radar_state.json: 1/19 giải | Bạch Thủ: 25 (Lót lộn: 52) | Tứ Thủ: ['25', '32', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:15:59] Đã cập nhật live_radar_state.json: 1/19 giải | Bạch Thủ: 25 (Lót lộn: 52) | Tứ Thủ: ['25', '32', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:16:08] Đã cập nhật live_radar_state.json: 2/19 giải | Bạch Thủ: 25 (Lót lộn: 52) | Tứ Thủ: ['25', '32', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:16:18] Đã cập nhật live_radar_state.json: 2/19 giải | Bạch Thủ: 25 (Lót lộn: 52) | Tứ Thủ: ['25', '32', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:16:27] Đã cập nhật live_radar_state.json: 2/19 giải | Bạch Thủ: 25 (Lót lộn: 52) | Tứ Thủ: ['25', '32', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:16:37] Đã cập nhật live_radar_state.json: 3/19 giải | Bạch Thủ: 25 (Lót lộn: 52) | Tứ Thủ: ['25', '32', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:16:50] Đã cập nhật live_radar_state.json: 3/19 giải | Bạch Thủ: 25 (Lót lộn: 52) | Tứ Thủ: ['25', '32', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:17:00] Đã cập nhật live_radar_state.json: 4/19 giải | Bạch Thủ: 25 (Lót lộn: 52) | Tứ Thủ: ['25', '32', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:17:09] Đã cập nhật live_radar_state.json: 4/19 giải | Bạch Thủ: 25 (Lót lộn: 52) | Tứ Thủ: ['25', '32', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:17:19] Đã cập nhật live_radar_state.json: 4/19 giải | Bạch Thủ: 25 (Lót lộn: 52) | Tứ Thủ: ['25', '32', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:17:28] Đã cập nhật live_radar_state.json: 4/19 giải | Bạch Thủ: 25 (Lót lộn: 52) | Tứ Thủ: ['25', '32', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:17:41] Đã cập nhật live_radar_state.json: 4/19 giải | Bạch Thủ: 25 (Lót lộn: 52) | Tứ Thủ: ['25', '32', '16', '15'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:17:53] Đã cập nhật live_radar_state.json: 6/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:18:02] Đã cập nhật live_radar_state.json: 6/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:18:13] Đã cập nhật live_radar_state.json: 7/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:18:22] Đã cập nhật live_radar_state.json: 7/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:18:31] Đã cập nhật live_radar_state.json: 7/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:18:40] Đã cập nhật live_radar_state.json: 8/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:18:49] Đã cập nhật live_radar_state.json: 8/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:18:59] Đã cập nhật live_radar_state.json: 9/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:19:08] Đã cập nhật live_radar_state.json: 9/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:19:18] Đã cập nhật live_radar_state.json: 9/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:19:27] Đã cập nhật live_radar_state.json: 9/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:19:37] Đã cập nhật live_radar_state.json: 10/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:19:46] Đã cập nhật live_radar_state.json: 10/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:19:56] Đã cập nhật live_radar_state.json: 11/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:20:08] Đã cập nhật live_radar_state.json: 11/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:20:21] Đã cập nhật live_radar_state.json: 12/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:20:31] Đã cập nhật live_radar_state.json: 12/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:20:40] Đã cập nhật live_radar_state.json: 12/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:20:51] Đã cập nhật live_radar_state.json: 13/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:21:01] Đã cập nhật live_radar_state.json: 13/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:21:10] Đã cập nhật live_radar_state.json: 13/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:21:19] Đã cập nhật live_radar_state.json: 13/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:21:29] Đã cập nhật live_radar_state.json: 15/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:21:39] Đã cập nhật live_radar_state.json: 15/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:21:48] Đã cập nhật live_radar_state.json: 15/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:21:58] Đã cập nhật live_radar_state.json: 16/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:22:07] Đã cập nhật live_radar_state.json: 16/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:22:16] Đã cập nhật live_radar_state.json: 16/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:22:29] Đã cập nhật live_radar_state.json: 17/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:22:39] Đã cập nhật live_radar_state.json: 17/19 giải | Bạch Thủ: 29 (Lót lộn: 92) | Tứ Thủ: ['29', '42', '93', '38'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] [18:22:49] Đã cập nhật live_radar_state.json: 18/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:22:50] [Radar_Scanner] 📲 [TELEGRAM] Đã gửi bản tin chốt khóa G5.5 kỳ Chủ nhật ngày 29-11-2026 về điện thoại (5422717407)!
+[2026-11-29 18:22:50] [Radar_Scanner] =======================================================
+[2026-11-29 18:22:50] [Radar_Scanner] 🔒 [CHỐT KHÓA G5.5 - 18:22:50] ĐÃ HOÀN TẤT GIẢI G1->G5.5 KỲ Chủ nhật ngày 29-11-2026!
+[2026-11-29 18:22:50] [Radar_Scanner] 👑 BẠCH THỦ TOP 1: 42 (Lót lộn: 24) | 🔥 TỨ THỦ: ['42', '39', '25', '29']
+[2026-11-29 18:22:50] [Radar_Scanner] 🌟 TOP 3 CÀNG: ['7', '2', '3'] (ĐÁNH NGAY CHO GIẢI ĐẶC BIỆT HÔM NAY QUAY LÚC 18H30)
+[2026-11-29 18:22:50] [Radar_Scanner] ⏱️ HẠN CHỐT VÀO TIỀN: TRƯỚC 18H28!
+[2026-11-29 18:22:50] [Radar_Scanner] =======================================================
+[2026-11-29 18:31:19] [Logic_G1_G5] ==================================================================================
+[2026-11-29 18:31:19] [Logic_G1_G5] [*] ĐANG CHỜ KẾT QUẢ QUAY XONG ĐỦ 27 GIẢI (G.ĐB -> G7) ĐỂ CHỐT SỐ NGÀY HÔM SAU
+[2026-11-29 18:31:19] [Logic_G1_G5] [*] Ngay khi có Giải Đặc Biệt, Radar quét 107 vị trí, chốt dàn ngày mai & bắn Telegram!
+[2026-11-29 18:31:19] [Logic_G1_G5] ==================================================================================
+[2026-11-29 18:31:19] [Logic_G1_G5] ==================================================================================
+[2026-11-29 18:31:19] [Logic_G1_G5] XSMB AI - RADAR TĨNH TOÀN DIỆN (G.ĐB -> G7 | 107 VỊ TRÍ) DỰ ĐOÁN NGÀY HÔM SAU
+[2026-11-29 18:31:19] [Logic_G1_G5] ==================================================================================
+[2026-11-29 18:31:19] [Logic_G1_G5] [*] Kỳ vừa quay xong (N):   [Chủ nhật ngày 29-11-2026] - G.ĐB: 62612 (Đề: 12)
+[2026-11-29 18:31:19] [Logic_G1_G5] [*] Kỳ đối chiếu cầu (N-1): [Thứ bảy ngày 28-11-2026] - G.ĐB: 24191 (Đề: 91)
+[2026-11-29 18:31:19] [Logic_G1_G5] [*] Kỳ dự đoán chốt (N+1):  [Thứ hai ngày 30-11-2026]
+[2026-11-29 18:31:19] [Logic_G1_G5] ----------------------------------------------------------------------------------
+[2026-11-29 18:31:19] [Logic_G1_G5] BƯỚC 1: ĐỀ VỪA NỔ [Chủ nhật ngày 29-11-2026] & TẬP CHẠM ĐẦU / ĐUÔI DÒ CẦU
+[2026-11-29 18:31:19] [Logic_G1_G5] ----------------------------------------------------------------------------------
+[2026-11-29 18:31:19] [Logic_G1_G5] • Đề vừa nổ kỳ N: 12 (Giải ĐB: 62612)
+[2026-11-29 18:31:20] [Logic_G1_G5] • Chạm Đầu = 1  --> Bóng dương = 6  ==> Tập Đầu: [1, 6]
+[2026-11-29 18:31:20] [Logic_G1_G5] • Chạm Đuôi = 2  --> Bóng dương = 7  ==> Tập Đuôi: [2, 7]
+[2026-11-29 18:31:20] [Logic_G1_G5] ----------------------------------------------------------------------------------
+[2026-11-29 18:31:20] [Logic_G1_G5] BƯỚC 2 & 3: QUÉT 107 VỊ TRÍ (G.ĐB -> G7.4) & LỌC CẦU TINH NHUỆ CHO [Thứ hai ngày 30-11-2026]
+[2026-11-29 18:31:20] [Logic_G1_G5] ----------------------------------------------------------------------------------
+[2026-11-29 18:31:20] [Logic_G1_G5] • Vị trí Cầu Đầu tinh nhuệ (🟡): 7 vị trí (từ 21 vị trí chạm)
+[2026-11-29 18:31:20] [Logic_G1_G5] - Chạy 3-4+ ngày (Chỉ đạo): 1 vị trí
+[2026-11-29 18:31:20] [Logic_G1_G5] - Chạy 2 ngày (Đôn N3):     5 vị trí
+[2026-11-29 18:31:20] [Logic_G1_G5] • Vị trí Cầu Đuôi tinh nhuệ (🔵): 10 vị trí (từ 23 vị trí chạm)
+[2026-11-29 18:31:20] [Logic_G1_G5] - Chạy 3-4+ ngày (Chỉ đạo): 1 vị trí
+[2026-11-29 18:31:20] [Logic_G1_G5] - Chạy 2 ngày (Đôn N3):     4 vị trí
+[2026-11-29 18:31:22] [Radar_Scanner] [18:22:59] Đã cập nhật live_radar_state.json: 18/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:23:09] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:23:18] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:23:27] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:23:37] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:23:46] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:23:56] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:24:09] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:24:18] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:24:30] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:24:40] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:24:50] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:24:59] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:25:11] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:25:21] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:25:31] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:25:41] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:25:53] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:26:03] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:26:12] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:26:22] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:26:31] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:26:41] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:26:50] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:26:59] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:27:09] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:27:18] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:27:28] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:27:37] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:27:47] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:27:56] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:28:06] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:28:16] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:28:26] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:28:35] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:28:44] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:28:53] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:29:03] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:29:12] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:29:21] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:29:32] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:29:41] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:29:50] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:30:00] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:30:10] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:30:20] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:30:30] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:30:39] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:30:49] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:30:59] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:31:09] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] [18:31:21] Đã cập nhật live_radar_state.json: 19/19 giải | Bạch Thủ: 42 (Lót lộn: 24) | Tứ Thủ: ['42', '39', '25', '29'] | Dàn 9s: 9s | Dàn Lót: 56s | Lịch sử: 30 kỳ
+[2026-11-29 18:31:22] [Radar_Scanner] 📲 [TELEGRAM] Đã gửi bản tin đối chiếu kết quả Đề 12 kỳ Chủ nhật ngày 29-11-2026 về điện thoại (5422717407)!
+[2026-11-29 18:31:22] [Radar_Scanner] 🎯 [KẾT THÚC QUAY - 18:31:22] Đã có Giải Đặc Biệt: 12.
+[2026-11-29 18:31:22] -> TIẾN TRÌNH Radar_Scanner KẾT THÚC VỚI MÃ: 0
+[2026-11-29 18:31:36] [Logic_G1_G5] ==================================================================================
+[2026-11-29 18:31:36] [Logic_G1_G5] KẾT QUẢ CHỐT SỚM DỰ ĐOÁN CHO KỲ TIẾP THEO [Thứ hai ngày 30-11-2026]
+[2026-11-29 18:31:36] [Logic_G1_G5] ==================================================================================
+[2026-11-29 18:31:36] [Logic_G1_G5] 👑 TOP 01 BẠCH THỦ: [29] | 🛡️ SỐ ĐẢO (LÓT LỘN): [92] ==> CẶP SONG THỦ: [29 - 92]
+[2026-11-29 18:31:36] [Logic_G1_G5] -> Hội tụ Tổng G7 Thứ 7 [0, 1, 5, 6] × Thứ Mạnh Nhất [2, 3, 7, 8]
+[2026-11-29 18:31:36] [Logic_G1_G5] 🔥 TOP 04 TỨ THỦ TINH TÚY: ['29', '51', '42', '23']
+[2026-11-29 18:31:36] [Logic_G1_G5] ⭐ DÀN 09 SỐ CHỦ LỰC:     ['01', '23', '25', '29', '38', '42', '51', '65', '93']
+[2026-11-29 18:31:36] [Logic_G1_G5] 🔄 DÀN SỐ ĐẢO (BẢO HIỂM): ['10', '32', '52', '92', '83', '24', '15', '56', '39']
+[2026-11-29 18:31:36] [Logic_G1_G5] 💎 DÀN TINH TÚY GIAO THOA 60 SỐ CẤP 4 (44 số): ['01', '02', '03', '04', '05', '11', '15', '19', '21', '23', '24', '26', '28', '29', '31', '32', '33', '34', '35', '37', '38', '39', '42', '43', '51', '55', '60', '61', '65', '69', '72', '80', '81', '82', '83', '84', '85', '87', '88', '91', '92', '95', '96', '97']
+[2026-11-29 18:31:36] [Logic_G1_G5] 🔵 DÀN SỐ LÓT N1 (59 số): ['01', '02', '03', '04', '05', '08', '09', '11', '12', '13', '15', '17', '18', '19', '21'] ...
+[2026-11-29 18:31:36] [Logic_G1_G5] [*] Đã lưu toàn bộ kết quả Radar G.ĐB->G7 vào: ket_qua_soi_cau_g1_g5.json
+[2026-11-29 18:31:36] [Logic_G1_G5] [*] Đã đồng bộ sang: 58_up_to_75\ket_qua_soi_cau_g1_g5.json
+[2026-11-29 18:31:36] [Logic_G1_G5] [*] Đã cập nhật lịch sử Radar G.ĐB->G7 vào: lich_su_phuong_phap.json
+[2026-11-29 18:31:36] [Logic_G1_G5] [*] Đã cập nhật lịch sử Radar G.ĐB->G7 vào: 58_up_to_75\lich_su_phuong_phap.json
+[2026-11-29 18:31:36] [Logic_G1_G5] [*] Đã cập nhật lịch sử Dàn Tinh Túy Ngày 1 vào: lich_su_phuong_phap.json
+[2026-11-29 18:31:36] [Logic_G1_G5] [*] Đã cập nhật lịch sử Dàn Tinh Túy Ngày 1 vào: 58_up_to_75\lich_su_phuong_phap.json
+[2026-11-29 18:31:36] [Logic_G1_G5] [✓ Telegram] Đã bắn thành công bản tin chốt số cho Nguyễn Trung Đông (NV02) qua Bảng Lương PX GCCK!
+[2026-11-29 18:31:36] [Logic_G1_G5] [✓ Cloud Sync] Đã đẩy thành công NO GDB [12] lên GitHub Pages!
+[2026-11-29 18:31:36] [Logic_G1_G5] [*] Đã hoàn tất chốt số dự đoán ngày hôm sau & gửi Telegram cho Nguyễn Trung Đông (NV02).
+[2026-11-29 18:31:37] -> TIẾN TRÌNH Logic_G1_G5 KẾT THÚC VỚI MÃ: 0
+[2026-11-29 18:31:37] ======================================================================
+[2026-11-29 18:31:37] HOÀN TẤT PHIÊN GIÁM SÁT LIVE XSMB HÔM NAY!
+[2026-11-29 18:31:37] ======================================================================
+
