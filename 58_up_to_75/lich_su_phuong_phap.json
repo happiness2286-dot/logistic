@@ -303,12 +303,55 @@
       "ty_le_bach_thu": 11.7,
       "trung_tu_thu": 12,
       "ty_le_tu_thu": 20.0,
-      "trung_dan_9": 25,
-      "ty_le_dan_9": 41.7,
+      "trung_dan_9": 26,
+      "ty_le_dan_9": 43.3,
       "trung_lot": 48,
       "ty_le_lot": 80.0
     },
     "lich_su": [
+      {
+        "ngay": "01/12/2026",
+        "de": "39",
+        "top1": "25",
+        "song_thu": [
+          "25",
+          "52"
+        ],
+        "top4": [
+          "25",
+          "37",
+          "28",
+          "32"
+        ],
+        "dan_9": [
+          "05",
+          "14",
+          "25",
+          "28",
+          "32",
+          "34",
+          "37",
+          "39",
+          "78"
+        ],
+        "dan_9_dao": [
+          "50",
+          "41",
+          "52",
+          "82",
+          "23",
+          "43",
+          "73",
+          "93",
+          "87"
+        ],
+        "hit_bt_exact": false,
+        "hit_song_thu": false,
+        "hit_tu_thu": false,
+        "hit_dan_9": true,
+        "ket_qua": "trung_dan_9",
+        "ghi_chu": "⭐ Trúng Dàn 9 Số & Đảo [39]"
+      },
       {
         "ngay": "30/11/2026",
         "de": "69",
@@ -2845,63 +2888,28 @@
         "hit_dan_9": false,
         "ket_qua": "trung_lot",
         "ghi_chu": "🛡️ Trúng Dàn Số Lót N1 [61]"
-      },
-      {
-        "ngay": "02/10/2026",
-        "de": "83",
-        "top1": "18",
-        "song_thu": [
-          "18",
-          "81"
-        ],
-        "top4": [
-          "18",
-          "02",
-          "09",
-          "54"
-        ],
-        "dan_9": [
-          "02",
-          "07",
-          "09",
-          "13",
-          "18",
-          "54",
-          "68",
-          "72",
-          "96"
-        ],
-        "dan_9_dao": [
-          "20",
-          "70",
-          "90",
-          "31",
-          "81",
-          "45",
-          "86",
-          "27",
-          "69"
-        ],
-        "hit_bt_exact": false,
-        "hit_song_thu": false,
-        "hit_tu_thu": false,
-        "hit_dan_9": false,
-        "ket_qua": "trung_lot",
-        "ghi_chu": "🛡️ Trúng Dàn Số Lót N1 [83]"
       }
     ]
   },
   "dan_tinh_tuy_ngay_1": {
     "tong_quan": {
       "tong_ngay": 60,
-      "trung": 38,
-      "truot": 22,
-      "ty_le_trung": 63.3,
-      "ty_le_truot": 36.7,
-      "dan_tb": 45.3,
-      "chuoi_thong": 0
+      "trung": 39,
+      "truot": 21,
+      "ty_le_trung": 65.0,
+      "ty_le_truot": 35.0,
+      "dan_tb": 45.4,
+      "chuoi_thong": 1
     },
     "lich_su": [
+      {
+        "stt": 61,
+        "ngay": "01/12/2026",
+        "de": "39",
+        "so_luong": 46,
+        "ket_qua": "trung",
+        "ghi_chu": "Trúng Đề 39 ✅ (Dàn 46 số)"
+      },
       {
         "stt": 60,
         "ngay": "30/11/2026",
@@ -3373,14 +3381,6 @@
         "so_luong": 45,
         "ket_qua": "trung",
         "ghi_chu": "Trúng Đề 61 ✅ (Dàn 45 số)"
-      },
-      {
-        "stt": 1,
-        "ngay": "02/10/2026",
-        "de": "83",
-        "so_luong": 45,
-        "ket_qua": "truot",
-        "ghi_chu": "Trượt Đề 83 ❌ (45 số)"
       }
     ]
   }
