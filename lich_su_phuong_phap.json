@@ -303,12 +303,55 @@
       "ty_le_bach_thu": 10.0,
       "trung_tu_thu": 11,
       "ty_le_tu_thu": 18.3,
-      "trung_dan_9": 26,
-      "ty_le_dan_9": 43.3,
+      "trung_dan_9": 25,
+      "ty_le_dan_9": 41.7,
       "trung_lot": 46,
       "ty_le_lot": 76.7
     },
     "lich_su": [
+      {
+        "ngay": "07/12/2026",
+        "de": "23",
+        "top1": "04",
+        "song_thu": [
+          "04",
+          "40"
+        ],
+        "top4": [
+          "04",
+          "15",
+          "59",
+          "87"
+        ],
+        "dan_9": [
+          "04",
+          "15",
+          "54",
+          "59",
+          "65",
+          "74",
+          "81",
+          "87",
+          "92"
+        ],
+        "dan_9_dao": [
+          "40",
+          "51",
+          "45",
+          "95",
+          "56",
+          "47",
+          "18",
+          "78",
+          "29"
+        ],
+        "hit_bt_exact": false,
+        "hit_song_thu": false,
+        "hit_tu_thu": false,
+        "hit_dan_9": false,
+        "ket_qua": "trung_lot",
+        "ghi_chu": "🛡️ Trúng Dàn Số Lót N1 [23]"
+      },
       {
         "ngay": "06/12/2026",
         "de": "49",
@@ -2845,49 +2888,6 @@
         "hit_dan_9": true,
         "ket_qua": "trung_dan_9",
         "ghi_chu": "⭐ Trúng Dàn 9 Số & Đảo [35]"
-      },
-      {
-        "ngay": "08/10/2026",
-        "de": "39",
-        "top1": "42",
-        "song_thu": [
-          "42",
-          "24"
-        ],
-        "top4": [
-          "42",
-          "83",
-          "20",
-          "48"
-        ],
-        "dan_9": [
-          "06",
-          "15",
-          "20",
-          "39",
-          "42",
-          "43",
-          "48",
-          "83",
-          "98"
-        ],
-        "dan_9_dao": [
-          "60",
-          "51",
-          "02",
-          "93",
-          "24",
-          "34",
-          "84",
-          "38",
-          "89"
-        ],
-        "hit_bt_exact": false,
-        "hit_song_thu": false,
-        "hit_tu_thu": false,
-        "hit_dan_9": true,
-        "ket_qua": "trung_dan_9",
-        "ghi_chu": "⭐ Trúng Dàn 9 Số & Đảo [39]"
       }
     ]
   },
@@ -2899,9 +2899,17 @@
       "ty_le_trung": 61.7,
       "ty_le_truot": 38.3,
       "dan_tb": 45.4,
-      "chuoi_thong": 0
+      "chuoi_thong": 1
     },
     "lich_su": [
+      {
+        "stt": 61,
+        "ngay": "07/12/2026",
+        "de": "23",
+        "so_luong": 45,
+        "ket_qua": "trung",
+        "ghi_chu": "Trúng Đề 23 ✅ (Dàn 45 số)"
+      },
       {
         "stt": 60,
         "ngay": "06/12/2026",
@@ -3373,14 +3381,6 @@
         "so_luong": 45,
         "ket_qua": "trung",
         "ghi_chu": "Trúng Đề 35 ✅ (Dàn 45 số)"
-      },
-      {
-        "stt": 1,
-        "ngay": "08/10/2026",
-        "de": "39",
-        "so_luong": 46,
-        "ket_qua": "trung",
-        "ghi_chu": "Trúng Đề 39 ✅ (Dàn 46 số)"
       }
     ]
   }
