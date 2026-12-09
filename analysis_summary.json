@@ -1,6 +1,6 @@
 {
-  "total_days": 338,
-  "last_date": "Thứ Ba ngày 08-12-2026",
+  "total_days": 339,
+  "last_date": "Thứ Tư ngày 09-12-2026",
   "last_week_number": 50,
   "top_weekly_selected": [
     "g7_2",
@@ -33,7 +33,6 @@
   "window_stats": {
     "30": {
       "freq": {
-        "26": 1,
         "72": 1,
         "83": 1,
         "29": 1,
@@ -62,7 +61,8 @@
         "16": 1,
         "49": 1,
         "23": 1,
-        "85": 1
+        "85": 1,
+        "77": 1
       },
       "g7_ranking": [
         {
@@ -72,8 +72,8 @@
         },
         {
           "position": "G7_1",
-          "hits": 9,
-          "rate": 30.0
+          "hits": 10,
+          "rate": 33.3
         },
         {
           "position": "G7_3",
@@ -89,7 +89,6 @@
     },
     "60": {
       "freq": {
-        "35": 1,
         "53": 1,
         "63": 2,
         "87": 1,
@@ -114,7 +113,7 @@
         "29": 2,
         "46": 2,
         "02": 2,
-        "77": 1,
+        "77": 2,
         "26": 1,
         "72": 1,
         "83": 1,
@@ -150,24 +149,23 @@
         },
         {
           "position": "G7_3",
-          "hits": 17,
-          "rate": 28.3
+          "hits": 16,
+          "rate": 26.7
+        },
+        {
+          "position": "G7_1",
+          "hits": 15,
+          "rate": 25.0
         },
         {
           "position": "G7_2",
           "hits": 15,
           "rate": 25.0
-        },
-        {
-          "position": "G7_1",
-          "hits": 14,
-          "rate": 23.3
         }
       ]
     },
     "90": {
       "freq": {
-        "04": 3,
         "81": 1,
         "52": 1,
         "51": 4,
@@ -212,13 +210,14 @@
         "17": 1,
         "46": 2,
         "02": 2,
-        "77": 1,
+        "77": 2,
         "26": 1,
         "72": 1,
         "93": 1,
         "25": 1,
         "03": 1,
         "78": 1,
+        "04": 2,
         "86": 1,
         "95": 1,
         "89": 1,
@@ -284,11 +283,11 @@
       "inter_rate": 54.2
     },
     "Thứ Ba": {
-      "evals": 47,
+      "evals": 48,
       "g7": {
         "g7_1": {
           "td": 2,
-          "b": 7
+          "b": 8
         },
         "g7_2": {
           "td": 5,
@@ -303,12 +302,12 @@
           "b": 3
         }
       },
-      "cham_hits": 36,
-      "cham_rate": 76.6,
+      "cham_hits": 37,
+      "cham_rate": 77.1,
       "goc_hits": 10,
-      "goc_rate": 21.3,
-      "inter_hits": 21,
-      "inter_rate": 44.7
+      "goc_rate": 20.8,
+      "inter_hits": 22,
+      "inter_rate": 45.8
     },
     "Thứ Tư": {
       "evals": 47,
@@ -447,19 +446,19 @@
     }
   },
   "overall_adv_stats": {
-    "cham_hits": 284,
+    "cham_hits": 285,
     "goc_hits": 77,
-    "inter_hits": 162,
+    "inter_hits": 163,
     "stl_goc_hits": 127,
     "stl_goc_total_nhay": 161,
-    "goc_lo_total_nhay": 1862,
-    "inter_lo_total_nhay": 4471,
-    "total_evals": 337
+    "goc_lo_total_nhay": 1866,
+    "inter_lo_total_nhay": 4482,
+    "total_evals": 338
   },
   "overall_g7_stats": {
     "g7_1": {
       "td": 28,
-      "b": 36
+      "b": 37
     },
     "g7_2": {
       "td": 29,
@@ -7888,57 +7887,90 @@
       "hit_stl_goc": "0 nháy",
       "hit_goc_lo": "7 nháy",
       "hit_inter_lo": "12 nháy"
+    },
+    {
+      "stt": 338,
+      "date": "Thứ Ba ngày 08-12-2026",
+      "dow_name": "Thứ Ba",
+      "g7_1": "18",
+      "g7_2": "73",
+      "g7_3": "26",
+      "g7_4": "32",
+      "chams": "123678",
+      "sums": "T0, T3, T4, T5, T8, T9",
+      "corner_sum": "T3-B8",
+      "inter_size": "44 con",
+      "next_date": "Thứ Tư ngày 09-12-2026",
+      "next_de": "77",
+      "hit_cham": "TRÚNG",
+      "hit_goc": "KHÔNG",
+      "hit_inter": "TRÚNG",
+      "stl_goc_pair": "12 - 21",
+      "hit_stl_goc": "0 nháy",
+      "hit_goc_lo": "4 nháy",
+      "hit_inter_lo": "11 nháy"
     }
   ],
   "g7_lo_predictions": {
-    "stl_goc_next": "12 - 21",
-    "btl_goc_next": "12",
+    "stl_goc_next": "49 - 94",
+    "btl_goc_next": "49",
     "stl_goc_hits": 127,
-    "stl_goc_rate": 37.69,
+    "stl_goc_rate": 37.57,
     "stl_goc_total_nhay": 161,
-    "goc_lo_total_nhay": 1862,
-    "inter_lo_total_nhay": 4471,
+    "goc_lo_total_nhay": 1866,
+    "inter_lo_total_nhay": 4482,
     "top_lo_g7_moc_chung": [
+      {
+        "number": "04",
+        "score": 47.0,
+        "source": "G7 & Ma Trận Consensus"
+      },
       {
         "number": "21",
         "score": 44.0,
         "source": "G7 & Ma Trận Consensus"
       },
       {
-        "number": "91",
-        "score": 44.0,
-        "source": "G7 & Ma Trận Consensus"
-      },
-      {
-        "number": "04",
+        "number": "12",
         "score": 42.0,
         "source": "G7 & Ma Trận Consensus"
       },
       {
-        "number": "12",
+        "number": "15",
         "score": 42.0,
         "source": "G7 & Ma Trận Consensus"
       }
     ]
   },
   "suggested_g7_cham": [
-    1,
     2,
-    3,
-    6,
-    7,
-    8
-  ],
-  "suggested_sums": [
-    0,
-    3,
     4,
     5,
+    9
+  ],
+  "suggested_sums": [
+    1,
+    3,
+    4,
+    6,
     8,
     9
   ],
   "top_20_consensus": [
     {
+      "number": "04",
+      "score": 47.0,
+      "tong": "Tổng 4",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 2,
+      "f60": 2,
+      "f90": 2,
+      "nhip": 7,
+      "rank": 1
+    },
+    {
       "number": "21",
       "score": 44.0,
       "tong": "Tổng 3",
@@ -7948,34 +7980,8 @@
       "f30": 1,
       "f60": 2,
       "f90": 2,
-      "nhip": 12,
-      "rank": 1
-    },
-    {
-      "number": "91",
-      "score": 44.0,
-      "tong": "Tổng 0",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 2,
-      "f90": 2,
-      "nhip": 10,
+      "nhip": 13,
       "rank": 2
-    },
-    {
-      "number": "04",
-      "score": 42.0,
-      "tong": "Tổng 4",
-      "is_cham_g7": "KHÔNG",
-      "in_pool": true,
-      "cham_g7": false,
-      "f30": 2,
-      "f60": 2,
-      "f90": 2,
-      "nhip": 6,
-      "rank": 3
     },
     {
       "number": "12",
@@ -7987,11 +7993,37 @@
       "f30": 1,
       "f60": 1,
       "f90": 2,
-      "nhip": 9,
+      "nhip": 10,
+      "rank": 3
+    },
+    {
+      "number": "15",
+      "score": 42.0,
+      "tong": "Tổng 6",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 2,
+      "nhip": 21,
       "rank": 4
     },
     {
-      "number": "03",
+      "number": "65",
+      "score": 42.0,
+      "tong": "Tổng 1",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 2,
+      "nhip": 22,
+      "rank": 5
+    },
+    {
+      "number": "49",
       "score": 41.0,
       "tong": "Tổng 3",
       "is_cham_g7": "CÓ",
@@ -8000,50 +8032,11 @@
       "f30": 1,
       "f60": 1,
       "f90": 1,
-      "nhip": 22,
-      "rank": 5
-    },
-    {
-      "number": "68",
-      "score": 41.0,
-      "tong": "Tổng 4",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 5,
+      "nhip": 3,
       "rank": 6
     },
     {
-      "number": "69",
-      "score": 41.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 8,
-      "rank": 7
-    },
-    {
-      "number": "78",
-      "score": 41.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 19,
-      "rank": 8
-    },
-    {
-      "number": "86",
+      "number": "95",
       "score": 41.0,
       "tong": "Tổng 4",
       "is_cham_g7": "CÓ",
@@ -8053,19 +8046,45 @@
       "f60": 1,
       "f90": 1,
       "nhip": 16,
-      "rank": 9
+      "rank": 7
     },
     {
-      "number": "23",
-      "score": 36.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "CÓ",
+      "number": "60",
+      "score": 37.0,
+      "tong": "Tổng 6",
+      "is_cham_g7": "KHÔNG",
       "in_pool": true,
-      "cham_g7": true,
+      "cham_g7": false,
+      "f30": 1,
+      "f60": 1,
+      "f90": 2,
+      "nhip": 19,
+      "rank": 8
+    },
+    {
+      "number": "03",
+      "score": 36.0,
+      "tong": "Tổng 3",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
       "f30": 1,
       "f60": 1,
       "f90": 1,
-      "nhip": 1,
+      "nhip": 23,
+      "rank": 9
+    },
+    {
+      "number": "68",
+      "score": 36.0,
+      "tong": "Tổng 4",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 6,
       "rank": 10
     },
     {
@@ -8078,11 +8097,11 @@
       "f30": 1,
       "f60": 1,
       "f90": 1,
-      "nhip": 0,
+      "nhip": 1,
       "rank": 11
     },
     {
-      "number": "95",
+      "number": "86",
       "score": 36.0,
       "tong": "Tổng 4",
       "is_cham_g7": "KHÔNG",
@@ -8091,509 +8110,89 @@
       "f30": 1,
       "f60": 1,
       "f90": 1,
-      "nhip": 15,
+      "nhip": 17,
       "rank": 12
     },
     {
-      "number": "14",
-      "score": 31.0,
-      "tong": "Tổng 5",
+      "number": "29",
+      "score": 35.0,
+      "tong": "Tổng 1",
       "is_cham_g7": "CÓ",
       "in_pool": true,
       "cham_g7": true,
-      "f30": 0,
+      "f30": 1,
       "f60": 2,
-      "f90": 2,
-      "nhip": 31,
+      "f90": 3,
+      "nhip": 28,
       "rank": 13
     },
     {
-      "number": "46",
-      "score": 31.0,
-      "tong": "Tổng 0",
+      "number": "51",
+      "score": 34.0,
+      "tong": "Tổng 6",
       "is_cham_g7": "CÓ",
       "in_pool": true,
       "cham_g7": true,
-      "f30": 0,
-      "f60": 2,
-      "f90": 2,
-      "nhip": 34,
+      "f30": 1,
+      "f60": 1,
+      "f90": 4,
+      "nhip": 26,
       "rank": 14
     },
     {
-      "number": "49",
-      "score": 31.0,
-      "tong": "Tổng 3",
-      "is_cham_g7": "KHÔNG",
-      "in_pool": true,
-      "cham_g7": false,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 2,
-      "rank": 15
-    },
-    {
-      "number": "63",
-      "score": 31.0,
-      "tong": "Tổng 9",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 2,
-      "f90": 2,
-      "nhip": 48,
-      "rank": 16
-    },
-    {
-      "number": "72",
-      "score": 31.0,
-      "tong": "Tổng 9",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 29,
-      "rank": 17
-    },
-    {
-      "number": "32",
-      "score": 30.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 1,
-      "f90": 3,
-      "nhip": 45,
-      "rank": 18
-    },
-    {
-      "number": "67",
-      "score": 29.0,
-      "tong": "Tổng 3",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 1,
-      "f90": 2,
-      "nhip": 46,
-      "rank": 19
-    },
-    {
-      "number": "17",
-      "score": 28.0,
-      "tong": "Tổng 8",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 37,
-      "rank": 20
-    }
-  ],
-  "top_10_ha_so": [
-    {
-      "number": "21",
-      "score": 44.0,
-      "tong": "Tổng 3",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 2,
-      "f90": 2,
-      "nhip": 12,
-      "rank": 1
-    },
-    {
-      "number": "91",
-      "score": 44.0,
-      "tong": "Tổng 0",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 2,
-      "f90": 2,
-      "nhip": 10,
-      "rank": 2
-    },
-    {
-      "number": "04",
-      "score": 42.0,
+      "number": "77",
+      "score": 34.0,
       "tong": "Tổng 4",
       "is_cham_g7": "KHÔNG",
       "in_pool": true,
       "cham_g7": false,
-      "f30": 2,
-      "f60": 2,
-      "f90": 2,
-      "nhip": 6,
-      "rank": 3
-    },
-    {
-      "number": "12",
-      "score": 42.0,
-      "tong": "Tổng 3",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 2,
-      "nhip": 9,
-      "rank": 4
-    },
-    {
-      "number": "03",
-      "score": 41.0,
-      "tong": "Tổng 3",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 22,
-      "rank": 5
-    },
-    {
-      "number": "68",
-      "score": 41.0,
-      "tong": "Tổng 4",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 5,
-      "rank": 6
-    },
-    {
-      "number": "69",
-      "score": 41.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 8,
-      "rank": 7
-    },
-    {
-      "number": "78",
-      "score": 41.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 19,
-      "rank": 8
-    },
-    {
-      "number": "86",
-      "score": 41.0,
-      "tong": "Tổng 4",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 16,
-      "rank": 9
-    },
-    {
-      "number": "23",
-      "score": 36.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 1,
-      "rank": 10
-    }
-  ],
-  "lucky26_matrix_100": [
-    {
-      "number": "21",
-      "score": 44.0,
-      "tong": "Tổng 3",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
       "f30": 1,
       "f60": 2,
       "f90": 2,
-      "nhip": 12,
-      "rank": 1
-    },
-    {
-      "number": "91",
-      "score": 44.0,
-      "tong": "Tổng 0",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 2,
-      "f90": 2,
-      "nhip": 10,
-      "rank": 2
-    },
-    {
-      "number": "04",
-      "score": 42.0,
-      "tong": "Tổng 4",
-      "is_cham_g7": "KHÔNG",
-      "in_pool": true,
-      "cham_g7": false,
-      "f30": 2,
-      "f60": 2,
-      "f90": 2,
-      "nhip": 6,
-      "rank": 3
-    },
-    {
-      "number": "12",
-      "score": 42.0,
-      "tong": "Tổng 3",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 2,
-      "nhip": 9,
-      "rank": 4
-    },
-    {
-      "number": "03",
-      "score": 41.0,
-      "tong": "Tổng 3",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 22,
-      "rank": 5
-    },
-    {
-      "number": "68",
-      "score": 41.0,
-      "tong": "Tổng 4",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 5,
-      "rank": 6
-    },
-    {
-      "number": "69",
-      "score": 41.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 8,
-      "rank": 7
-    },
-    {
-      "number": "78",
-      "score": 41.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 19,
-      "rank": 8
-    },
-    {
-      "number": "86",
-      "score": 41.0,
-      "tong": "Tổng 4",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 16,
-      "rank": 9
-    },
-    {
-      "number": "23",
-      "score": 36.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 1,
-      "rank": 10
-    },
-    {
-      "number": "85",
-      "score": 36.0,
-      "tong": "Tổng 3",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
       "nhip": 0,
-      "rank": 11
-    },
-    {
-      "number": "95",
-      "score": 36.0,
-      "tong": "Tổng 4",
-      "is_cham_g7": "KHÔNG",
-      "in_pool": true,
-      "cham_g7": false,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 15,
-      "rank": 12
-    },
-    {
-      "number": "14",
-      "score": 31.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 2,
-      "f90": 2,
-      "nhip": 31,
-      "rank": 13
-    },
-    {
-      "number": "46",
-      "score": 31.0,
-      "tong": "Tổng 0",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 2,
-      "f90": 2,
-      "nhip": 34,
-      "rank": 14
-    },
-    {
-      "number": "49",
-      "score": 31.0,
-      "tong": "Tổng 3",
-      "is_cham_g7": "KHÔNG",
-      "in_pool": true,
-      "cham_g7": false,
-      "f30": 1,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 2,
       "rank": 15
     },
     {
-      "number": "63",
-      "score": 31.0,
-      "tong": "Tổng 9",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 2,
-      "f90": 2,
-      "nhip": 48,
-      "rank": 16
-    },
-    {
-      "number": "72",
-      "score": 31.0,
+      "number": "54",
+      "score": 33.0,
       "tong": "Tổng 9",
       "is_cham_g7": "CÓ",
       "in_pool": true,
       "cham_g7": true,
       "f30": 1,
       "f60": 1,
-      "f90": 1,
-      "nhip": 29,
-      "rank": 17
+      "f90": 3,
+      "nhip": 27,
+      "rank": 16
     },
     {
-      "number": "32",
-      "score": 30.0,
-      "tong": "Tổng 5",
+      "number": "59",
+      "score": 31.0,
+      "tong": "Tổng 4",
       "is_cham_g7": "CÓ",
       "in_pool": true,
       "cham_g7": true,
       "f30": 0,
-      "f60": 1,
-      "f90": 3,
-      "nhip": 45,
-      "rank": 18
+      "f60": 2,
+      "f90": 2,
+      "nhip": 40,
+      "rank": 17
     },
     {
-      "number": "67",
+      "number": "42",
       "score": 29.0,
-      "tong": "Tổng 3",
+      "tong": "Tổng 6",
       "is_cham_g7": "CÓ",
       "in_pool": true,
       "cham_g7": true,
       "f30": 0,
       "f60": 1,
       "f90": 2,
-      "nhip": 46,
-      "rank": 19
+      "nhip": 52,
+      "rank": 18
     },
     {
-      "number": "17",
-      "score": 28.0,
-      "tong": "Tổng 8",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 37,
-      "rank": 20
-    },
-    {
-      "number": "18",
+      "number": "09",
       "score": 28.0,
       "tong": "Tổng 9",
       "is_cham_g7": "CÓ",
@@ -8602,8 +8201,8 @@
       "f30": 0,
       "f60": 1,
       "f90": 1,
-      "nhip": 56,
-      "rank": 21
+      "nhip": 50,
+      "rank": 19
     },
     {
       "number": "26",
@@ -8615,24 +8214,392 @@
       "f30": 0,
       "f60": 1,
       "f90": 1,
-      "nhip": 30,
-      "rank": 22
+      "nhip": 31,
+      "rank": 20
+    }
+  ],
+  "top_10_ha_so": [
+    {
+      "number": "04",
+      "score": 47.0,
+      "tong": "Tổng 4",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 2,
+      "f60": 2,
+      "f90": 2,
+      "nhip": 7,
+      "rank": 1
     },
     {
-      "number": "28",
+      "number": "21",
+      "score": 44.0,
+      "tong": "Tổng 3",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 2,
+      "f90": 2,
+      "nhip": 13,
+      "rank": 2
+    },
+    {
+      "number": "12",
+      "score": 42.0,
+      "tong": "Tổng 3",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 2,
+      "nhip": 10,
+      "rank": 3
+    },
+    {
+      "number": "15",
+      "score": 42.0,
+      "tong": "Tổng 6",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 2,
+      "nhip": 21,
+      "rank": 4
+    },
+    {
+      "number": "65",
+      "score": 42.0,
+      "tong": "Tổng 1",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 2,
+      "nhip": 22,
+      "rank": 5
+    },
+    {
+      "number": "49",
+      "score": 41.0,
+      "tong": "Tổng 3",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 3,
+      "rank": 6
+    },
+    {
+      "number": "95",
+      "score": 41.0,
+      "tong": "Tổng 4",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 16,
+      "rank": 7
+    },
+    {
+      "number": "60",
+      "score": 37.0,
+      "tong": "Tổng 6",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 1,
+      "f60": 1,
+      "f90": 2,
+      "nhip": 19,
+      "rank": 8
+    },
+    {
+      "number": "03",
+      "score": 36.0,
+      "tong": "Tổng 3",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 23,
+      "rank": 9
+    },
+    {
+      "number": "68",
+      "score": 36.0,
+      "tong": "Tổng 4",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 6,
+      "rank": 10
+    }
+  ],
+  "lucky26_matrix_100": [
+    {
+      "number": "04",
+      "score": 47.0,
+      "tong": "Tổng 4",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 2,
+      "f60": 2,
+      "f90": 2,
+      "nhip": 7,
+      "rank": 1
+    },
+    {
+      "number": "21",
+      "score": 44.0,
+      "tong": "Tổng 3",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 2,
+      "f90": 2,
+      "nhip": 13,
+      "rank": 2
+    },
+    {
+      "number": "12",
+      "score": 42.0,
+      "tong": "Tổng 3",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 2,
+      "nhip": 10,
+      "rank": 3
+    },
+    {
+      "number": "15",
+      "score": 42.0,
+      "tong": "Tổng 6",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 2,
+      "nhip": 21,
+      "rank": 4
+    },
+    {
+      "number": "65",
+      "score": 42.0,
+      "tong": "Tổng 1",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 2,
+      "nhip": 22,
+      "rank": 5
+    },
+    {
+      "number": "49",
+      "score": 41.0,
+      "tong": "Tổng 3",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 3,
+      "rank": 6
+    },
+    {
+      "number": "95",
+      "score": 41.0,
+      "tong": "Tổng 4",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 16,
+      "rank": 7
+    },
+    {
+      "number": "60",
+      "score": 37.0,
+      "tong": "Tổng 6",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 1,
+      "f60": 1,
+      "f90": 2,
+      "nhip": 19,
+      "rank": 8
+    },
+    {
+      "number": "03",
+      "score": 36.0,
+      "tong": "Tổng 3",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 23,
+      "rank": 9
+    },
+    {
+      "number": "68",
+      "score": 36.0,
+      "tong": "Tổng 4",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 6,
+      "rank": 10
+    },
+    {
+      "number": "85",
+      "score": 36.0,
+      "tong": "Tổng 3",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 1,
+      "rank": 11
+    },
+    {
+      "number": "86",
+      "score": 36.0,
+      "tong": "Tổng 4",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 17,
+      "rank": 12
+    },
+    {
+      "number": "29",
+      "score": 35.0,
+      "tong": "Tổng 1",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 2,
+      "f90": 3,
+      "nhip": 28,
+      "rank": 13
+    },
+    {
+      "number": "51",
+      "score": 34.0,
+      "tong": "Tổng 6",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 4,
+      "nhip": 26,
+      "rank": 14
+    },
+    {
+      "number": "77",
+      "score": 34.0,
+      "tong": "Tổng 4",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 1,
+      "f60": 2,
+      "f90": 2,
+      "nhip": 0,
+      "rank": 15
+    },
+    {
+      "number": "54",
+      "score": 33.0,
+      "tong": "Tổng 9",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 3,
+      "nhip": 27,
+      "rank": 16
+    },
+    {
+      "number": "59",
+      "score": 31.0,
+      "tong": "Tổng 4",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 0,
+      "f60": 2,
+      "f90": 2,
+      "nhip": 40,
+      "rank": 17
+    },
+    {
+      "number": "42",
+      "score": 29.0,
+      "tong": "Tổng 6",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 0,
+      "f60": 1,
+      "f90": 2,
+      "nhip": 52,
+      "rank": 18
+    },
+    {
+      "number": "09",
       "score": 28.0,
-      "tong": "Tổng 0",
+      "tong": "Tổng 9",
       "is_cham_g7": "CÓ",
       "in_pool": true,
       "cham_g7": true,
       "f30": 0,
       "f60": 1,
       "f90": 1,
-      "nhip": 44,
-      "rank": 23
+      "nhip": 50,
+      "rank": 19
     },
     {
-      "number": "53",
+      "number": "26",
       "score": 28.0,
       "tong": "Tổng 8",
       "is_cham_g7": "CÓ",
@@ -8641,47 +8608,47 @@
       "f30": 0,
       "f60": 1,
       "f90": 1,
-      "nhip": 59,
-      "rank": 24
+      "nhip": 31,
+      "rank": 20
     },
     {
-      "number": "54",
+      "number": "56",
+      "score": 28.0,
+      "tong": "Tổng 1",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 0,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 54,
+      "rank": 21
+    },
+    {
+      "number": "72",
       "score": 28.0,
       "tong": "Tổng 9",
-      "is_cham_g7": "KHÔNG",
-      "in_pool": true,
-      "cham_g7": false,
-      "f30": 1,
-      "f60": 1,
-      "f90": 3,
-      "nhip": 26,
-      "rank": 25
-    },
-    {
-      "number": "77",
-      "score": 28.0,
-      "tong": "Tổng 4",
       "is_cham_g7": "CÓ",
       "in_pool": true,
       "cham_g7": true,
       "f30": 0,
       "f60": 1,
       "f90": 1,
-      "nhip": 32,
-      "rank": 26
+      "nhip": 30,
+      "rank": 22
     },
     {
-      "number": "87",
+      "number": "90",
       "score": 28.0,
-      "tong": "Tổng 5",
+      "tong": "Tổng 9",
       "is_cham_g7": "CÓ",
       "in_pool": true,
       "cham_g7": true,
       "f30": 0,
       "f60": 1,
       "f90": 1,
-      "nhip": 57,
-      "rank": 27
+      "nhip": 51,
+      "rank": 23
     },
     {
       "number": "22",
@@ -8693,21 +8660,21 @@
       "f30": 0,
       "f60": 0,
       "f90": 2,
-      "nhip": 77,
-      "rank": 28
+      "nhip": 78,
+      "rank": 24
     },
     {
-      "number": "08",
-      "score": 26.0,
-      "tong": "Tổng 8",
-      "is_cham_g7": "CÓ",
+      "number": "83",
+      "score": 27.0,
+      "tong": "Tổng 1",
+      "is_cham_g7": "KHÔNG",
       "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 1,
-      "nhip": 68,
-      "rank": 29
+      "cham_g7": false,
+      "f30": 1,
+      "f60": 1,
+      "f90": 2,
+      "nhip": 29,
+      "rank": 25
     },
     {
       "number": "35",
@@ -8719,86 +8686,73 @@
       "f30": 0,
       "f60": 0,
       "f90": 1,
-      "nhip": 60,
-      "rank": 30
+      "nhip": 61,
+      "rank": 26
     },
     {
-      "number": "59",
+      "number": "44",
       "score": 26.0,
-      "tong": "Tổng 4",
+      "tong": "Tổng 8",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 0,
+      "f60": 0,
+      "f90": 1,
+      "nhip": 84,
+      "rank": 27
+    },
+    {
+      "number": "53",
+      "score": 26.0,
+      "tong": "Tổng 8",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 0,
+      "f60": 0,
+      "f90": 1,
+      "nhip": 60,
+      "rank": 28
+    },
+    {
+      "number": "63",
+      "score": 26.0,
+      "tong": "Tổng 9",
       "is_cham_g7": "KHÔNG",
       "in_pool": true,
       "cham_g7": false,
       "f30": 0,
       "f60": 2,
       "f90": 2,
-      "nhip": 39,
+      "nhip": 49,
+      "rank": 29
+    },
+    {
+      "number": "99",
+      "score": 26.0,
+      "tong": "Tổng 8",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 0,
+      "f60": 0,
+      "f90": 1,
+      "nhip": 87,
+      "rank": 30
+    },
+    {
+      "number": "24",
+      "score": 25.0,
+      "tong": "Tổng 6",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 264,
       "rank": 31
-    },
-    {
-      "number": "73",
-      "score": 26.0,
-      "tong": "Tổng 0",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 1,
-      "nhip": 72,
-      "rank": 32
-    },
-    {
-      "number": "81",
-      "score": 26.0,
-      "tong": "Tổng 9",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 1,
-      "nhip": 89,
-      "rank": 33
-    },
-    {
-      "number": "96",
-      "score": 26.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 1,
-      "nhip": 75,
-      "rank": 34
-    },
-    {
-      "number": "13",
-      "score": 25.0,
-      "tong": "Tổng 4",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 108,
-      "rank": 35
-    },
-    {
-      "number": "19",
-      "score": 25.0,
-      "tong": "Tổng 0",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 146,
-      "rank": 36
     },
     {
       "number": "27",
@@ -8810,24 +8764,11 @@
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 325,
-      "rank": 37
+      "nhip": 326,
+      "rank": 32
     },
     {
-      "number": "30",
-      "score": 25.0,
-      "tong": "Tổng 3",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 293,
-      "rank": 38
-    },
-    {
-      "number": "31",
+      "number": "40",
       "score": 25.0,
       "tong": "Tổng 4",
       "is_cham_g7": "CÓ",
@@ -8836,11 +8777,11 @@
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 999,
-      "rank": 39
+      "nhip": 216,
+      "rank": 33
     },
     {
-      "number": "36",
+      "number": "45",
       "score": 25.0,
       "tong": "Tổng 9",
       "is_cham_g7": "CÓ",
@@ -8849,34 +8790,21 @@
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 169,
-      "rank": 40
+      "nhip": 104,
+      "rank": 34
     },
     {
-      "number": "37",
+      "number": "47",
       "score": 25.0,
-      "tong": "Tổng 0",
+      "tong": "Tổng 1",
       "is_cham_g7": "CÓ",
       "in_pool": true,
       "cham_g7": true,
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 94,
-      "rank": 41
-    },
-    {
-      "number": "41",
-      "score": 25.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 216,
-      "rank": 42
+      "nhip": 128,
+      "rank": 35
     },
     {
       "number": "58",
@@ -8889,7 +8817,7 @@
       "f60": 0,
       "f90": 0,
       "nhip": 999,
-      "rank": 43
+      "rank": 36
     },
     {
       "number": "62",
@@ -8901,37 +8829,50 @@
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 314,
-      "rank": 44
+      "nhip": 315,
+      "rank": 37
     },
     {
-      "number": "64",
+      "number": "74",
       "score": 25.0,
-      "tong": "Tổng 0",
+      "tong": "Tổng 1",
       "is_cham_g7": "CÓ",
       "in_pool": true,
       "cham_g7": true,
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 219,
-      "rank": 45
+      "nhip": 313,
+      "rank": 38
     },
     {
-      "number": "71",
+      "number": "79",
       "score": 25.0,
-      "tong": "Tổng 8",
+      "tong": "Tổng 6",
       "is_cham_g7": "CÓ",
       "in_pool": true,
       "cham_g7": true,
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 156,
-      "rank": 46
+      "nhip": 124,
+      "rank": 39
     },
     {
-      "number": "76",
+      "number": "92",
+      "score": 25.0,
+      "tong": "Tổng 1",
+      "is_cham_g7": "CÓ",
+      "in_pool": true,
+      "cham_g7": true,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 214,
+      "rank": 40
+    },
+    {
+      "number": "94",
       "score": 25.0,
       "tong": "Tổng 3",
       "is_cham_g7": "CÓ",
@@ -8940,34 +8881,21 @@
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 228,
-      "rank": 47
+      "nhip": 150,
+      "rank": 41
     },
     {
-      "number": "80",
+      "number": "97",
       "score": 25.0,
-      "tong": "Tổng 8",
+      "tong": "Tổng 6",
       "is_cham_g7": "CÓ",
       "in_pool": true,
       "cham_g7": true,
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 105,
-      "rank": 48
-    },
-    {
-      "number": "82",
-      "score": 25.0,
-      "tong": "Tổng 0",
-      "is_cham_g7": "CÓ",
-      "in_pool": true,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 245,
-      "rank": 49
+      "nhip": 156,
+      "rank": 42
     },
     {
       "number": "02",
@@ -8979,60 +8907,86 @@
       "f30": 1,
       "f60": 2,
       "f90": 2,
-      "nhip": 13,
-      "rank": 50
+      "nhip": 14,
+      "rank": 43
     },
     {
-      "number": "51",
+      "number": "38",
       "score": 24.0,
-      "tong": "Tổng 6",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 4,
-      "nhip": 25,
-      "rank": 51
-    },
-    {
-      "number": "09",
-      "score": 23.0,
-      "tong": "Tổng 9",
+      "tong": "Tổng 1",
       "is_cham_g7": "KHÔNG",
       "in_pool": true,
       "cham_g7": false,
       "f30": 0,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 49,
-      "rank": 52
-    },
-    {
-      "number": "90",
-      "score": 23.0,
-      "tong": "Tổng 9",
-      "is_cham_g7": "KHÔNG",
-      "in_pool": true,
-      "cham_g7": false,
-      "f30": 0,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 50,
-      "rank": 53
-    },
-    {
-      "number": "15",
-      "score": 22.0,
-      "tong": "Tổng 6",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 1,
       "f60": 1,
       "f90": 2,
-      "nhip": 20,
-      "rank": 54
+      "nhip": 53,
+      "rank": 44
+    },
+    {
+      "number": "67",
+      "score": 24.0,
+      "tong": "Tổng 3",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 1,
+      "f90": 2,
+      "nhip": 47,
+      "rank": 45
+    },
+    {
+      "number": "91",
+      "score": 24.0,
+      "tong": "Tổng 0",
+      "is_cham_g7": "CÓ",
+      "in_pool": false,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 2,
+      "f90": 2,
+      "nhip": 11,
+      "rank": 46
+    },
+    {
+      "number": "01",
+      "score": 23.0,
+      "tong": "Tổng 1",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 41,
+      "rank": 47
+    },
+    {
+      "number": "17",
+      "score": 23.0,
+      "tong": "Tổng 8",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 38,
+      "rank": 48
+    },
+    {
+      "number": "18",
+      "score": 23.0,
+      "tong": "Tổng 9",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 57,
+      "rank": 49
     },
     {
       "number": "39",
@@ -9044,47 +8998,34 @@
       "f30": 1,
       "f60": 1,
       "f90": 2,
-      "nhip": 7,
-      "rank": 55
+      "nhip": 8,
+      "rank": 50
     },
     {
-      "number": "60",
-      "score": 22.0,
-      "tong": "Tổng 6",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 2,
-      "nhip": 18,
-      "rank": 56
-    },
-    {
-      "number": "65",
-      "score": 22.0,
-      "tong": "Tổng 1",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
-      "f90": 2,
-      "nhip": 21,
-      "rank": 57
-    },
-    {
-      "number": "16",
+      "number": "06",
       "score": 21.0,
-      "tong": "Tổng 7",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
+      "tong": "Tổng 6",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
       "f90": 1,
-      "nhip": 3,
-      "rank": 58
+      "nhip": 77,
+      "rank": 51
+    },
+    {
+      "number": "08",
+      "score": 21.0,
+      "tong": "Tổng 8",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 1,
+      "nhip": 69,
+      "rank": 52
     },
     {
       "number": "20",
@@ -9096,8 +9037,8 @@
       "f30": 1,
       "f60": 1,
       "f90": 1,
-      "nhip": 4,
-      "rank": 59
+      "nhip": 5,
+      "rank": 53
     },
     {
       "number": "25",
@@ -9109,8 +9050,8 @@
       "f30": 1,
       "f60": 1,
       "f90": 1,
-      "nhip": 23,
-      "rank": 60
+      "nhip": 24,
+      "rank": 54
     },
     {
       "number": "34",
@@ -9122,21 +9063,34 @@
       "f30": 1,
       "f60": 1,
       "f90": 1,
-      "nhip": 11,
-      "rank": 61
+      "nhip": 12,
+      "rank": 55
     },
     {
-      "number": "44",
+      "number": "69",
       "score": 21.0,
-      "tong": "Tổng 8",
+      "tong": "Tổng 5",
+      "is_cham_g7": "CÓ",
+      "in_pool": false,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 9,
+      "rank": 56
+    },
+    {
+      "number": "88",
+      "score": 21.0,
+      "tong": "Tổng 6",
       "is_cham_g7": "KHÔNG",
       "in_pool": true,
       "cham_g7": false,
       "f30": 0,
       "f60": 0,
       "f90": 1,
-      "nhip": 83,
-      "rank": 62
+      "nhip": 63,
+      "rank": 57
     },
     {
       "number": "89",
@@ -9148,8 +9102,8 @@
       "f30": 1,
       "f60": 1,
       "f90": 1,
-      "nhip": 14,
-      "rank": 63
+      "nhip": 15,
+      "rank": 58
     },
     {
       "number": "93",
@@ -9161,50 +9115,24 @@
       "f30": 1,
       "f60": 1,
       "f90": 1,
-      "nhip": 24,
-      "rank": 64
+      "nhip": 25,
+      "rank": 59
     },
     {
-      "number": "99",
-      "score": 21.0,
-      "tong": "Tổng 8",
-      "is_cham_g7": "KHÔNG",
-      "in_pool": true,
-      "cham_g7": false,
-      "f30": 0,
-      "f60": 0,
-      "f90": 1,
-      "nhip": 86,
-      "rank": 65
-    },
-    {
-      "number": "00",
+      "number": "10",
       "score": 20.0,
-      "tong": "Tổng 0",
+      "tong": "Tổng 1",
       "is_cham_g7": "KHÔNG",
       "in_pool": true,
       "cham_g7": false,
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 133,
-      "rank": 66
+      "nhip": 131,
+      "rank": 60
     },
     {
-      "number": "05",
-      "score": 20.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "KHÔNG",
-      "in_pool": true,
-      "cham_g7": false,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 183,
-      "rank": 67
-    },
-    {
-      "number": "40",
+      "number": "13",
       "score": 20.0,
       "tong": "Tổng 4",
       "is_cham_g7": "KHÔNG",
@@ -9213,50 +9141,11 @@
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 215,
-      "rank": 68
+      "nhip": 109,
+      "rank": 61
     },
     {
-      "number": "45",
-      "score": 20.0,
-      "tong": "Tổng 9",
-      "is_cham_g7": "KHÔNG",
-      "in_pool": true,
-      "cham_g7": false,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 103,
-      "rank": 69
-    },
-    {
-      "number": "50",
-      "score": 20.0,
-      "tong": "Tổng 5",
-      "is_cham_g7": "KHÔNG",
-      "in_pool": true,
-      "cham_g7": false,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 194,
-      "rank": 70
-    },
-    {
-      "number": "55",
-      "score": 20.0,
-      "tong": "Tổng 0",
-      "is_cham_g7": "KHÔNG",
-      "in_pool": true,
-      "cham_g7": false,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 172,
-      "rank": 71
-    },
-    {
-      "number": "94",
+      "number": "30",
       "score": 20.0,
       "tong": "Tổng 3",
       "is_cham_g7": "KHÔNG",
@@ -9265,86 +9154,190 @@
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 149,
+      "nhip": 294,
+      "rank": 62
+    },
+    {
+      "number": "31",
+      "score": 20.0,
+      "tong": "Tổng 4",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 999,
+      "rank": 63
+    },
+    {
+      "number": "33",
+      "score": 20.0,
+      "tong": "Tổng 6",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 110,
+      "rank": 64
+    },
+    {
+      "number": "36",
+      "score": 20.0,
+      "tong": "Tổng 9",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 170,
+      "rank": 65
+    },
+    {
+      "number": "71",
+      "score": 20.0,
+      "tong": "Tổng 8",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 157,
+      "rank": 66
+    },
+    {
+      "number": "76",
+      "score": 20.0,
+      "tong": "Tổng 3",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 229,
+      "rank": 67
+    },
+    {
+      "number": "80",
+      "score": 20.0,
+      "tong": "Tổng 8",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 106,
+      "rank": 68
+    },
+    {
+      "number": "81",
+      "score": 20.0,
+      "tong": "Tổng 9",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": true,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 90,
+      "rank": 69
+    },
+    {
+      "number": "16",
+      "score": 16.0,
+      "tong": "Tổng 7",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": false,
+      "cham_g7": false,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 4,
+      "rank": 70
+    },
+    {
+      "number": "23",
+      "score": 16.0,
+      "tong": "Tổng 5",
+      "is_cham_g7": "CÓ",
+      "in_pool": false,
+      "cham_g7": true,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 2,
+      "rank": 71
+    },
+    {
+      "number": "78",
+      "score": 16.0,
+      "tong": "Tổng 5",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": false,
+      "cham_g7": false,
+      "f30": 1,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 20,
       "rank": 72
     },
     {
-      "number": "29",
-      "score": 15.0,
-      "tong": "Tổng 1",
+      "number": "14",
+      "score": 11.0,
+      "tong": "Tổng 5",
       "is_cham_g7": "CÓ",
       "in_pool": false,
       "cham_g7": true,
-      "f30": 1,
+      "f30": 0,
       "f60": 2,
-      "f90": 3,
-      "nhip": 27,
+      "f90": 2,
+      "nhip": 32,
       "rank": 73
     },
     {
-      "number": "83",
-      "score": 12.0,
-      "tong": "Tổng 1",
+      "number": "46",
+      "score": 11.0,
+      "tong": "Tổng 0",
       "is_cham_g7": "CÓ",
       "in_pool": false,
       "cham_g7": true,
-      "f30": 1,
-      "f60": 1,
+      "f30": 0,
+      "f60": 2,
       "f90": 2,
-      "nhip": 28,
+      "nhip": 35,
       "rank": 74
     },
     {
-      "number": "38",
-      "score": 9.0,
-      "tong": "Tổng 1",
+      "number": "32",
+      "score": 10.0,
+      "tong": "Tổng 5",
       "is_cham_g7": "CÓ",
       "in_pool": false,
       "cham_g7": true,
       "f30": 0,
       "f60": 1,
-      "f90": 2,
-      "nhip": 52,
+      "f90": 3,
+      "nhip": 46,
       "rank": 75
     },
     {
-      "number": "42",
-      "score": 9.0,
-      "tong": "Tổng 6",
+      "number": "28",
+      "score": 8.0,
+      "tong": "Tổng 0",
       "is_cham_g7": "CÓ",
       "in_pool": false,
       "cham_g7": true,
       "f30": 0,
       "f60": 1,
-      "f90": 2,
-      "nhip": 51,
+      "f90": 1,
+      "nhip": 45,
       "rank": 76
-    },
-    {
-      "number": "01",
-      "score": 8.0,
-      "tong": "Tổng 1",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 40,
-      "rank": 77
-    },
-    {
-      "number": "56",
-      "score": 8.0,
-      "tong": "Tổng 1",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 53,
-      "rank": 78
     },
     {
       "number": "57",
@@ -9356,21 +9349,8 @@
       "f30": 0,
       "f60": 1,
       "f90": 1,
-      "nhip": 38,
-      "rank": 79
-    },
-    {
-      "number": "66",
-      "score": 8.0,
-      "tong": "Tổng 2",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 1,
-      "f90": 1,
-      "nhip": 54,
-      "rank": 80
+      "nhip": 39,
+      "rank": 77
     },
     {
       "number": "75",
@@ -9382,21 +9362,8 @@
       "f30": 0,
       "f60": 1,
       "f90": 1,
-      "nhip": 41,
-      "rank": 81
-    },
-    {
-      "number": "06",
-      "score": 6.0,
-      "tong": "Tổng 6",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 1,
-      "nhip": 76,
-      "rank": 82
+      "nhip": 42,
+      "rank": 78
     },
     {
       "number": "52",
@@ -9408,99 +9375,60 @@
       "f30": 0,
       "f60": 0,
       "f90": 1,
-      "nhip": 88,
+      "nhip": 89,
+      "rank": 79
+    },
+    {
+      "number": "96",
+      "score": 6.0,
+      "tong": "Tổng 5",
+      "is_cham_g7": "CÓ",
+      "in_pool": false,
+      "cham_g7": true,
+      "f30": 0,
+      "f60": 0,
+      "f90": 1,
+      "nhip": 76,
+      "rank": 80
+    },
+    {
+      "number": "05",
+      "score": 5.0,
+      "tong": "Tổng 5",
+      "is_cham_g7": "CÓ",
+      "in_pool": false,
+      "cham_g7": true,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 184,
+      "rank": 81
+    },
+    {
+      "number": "19",
+      "score": 5.0,
+      "tong": "Tổng 0",
+      "is_cham_g7": "CÓ",
+      "in_pool": false,
+      "cham_g7": true,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 147,
+      "rank": 82
+    },
+    {
+      "number": "41",
+      "score": 5.0,
+      "tong": "Tổng 5",
+      "is_cham_g7": "CÓ",
+      "in_pool": false,
+      "cham_g7": true,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 217,
       "rank": 83
-    },
-    {
-      "number": "61",
-      "score": 6.0,
-      "tong": "Tổng 7",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 1,
-      "nhip": 66,
-      "rank": 84
-    },
-    {
-      "number": "88",
-      "score": 6.0,
-      "tong": "Tổng 6",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 1,
-      "nhip": 62,
-      "rank": 85
-    },
-    {
-      "number": "07",
-      "score": 5.0,
-      "tong": "Tổng 7",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 999,
-      "rank": 86
-    },
-    {
-      "number": "10",
-      "score": 5.0,
-      "tong": "Tổng 1",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 130,
-      "rank": 87
-    },
-    {
-      "number": "11",
-      "score": 5.0,
-      "tong": "Tổng 2",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 96,
-      "rank": 88
-    },
-    {
-      "number": "24",
-      "score": 5.0,
-      "tong": "Tổng 6",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 263,
-      "rank": 89
-    },
-    {
-      "number": "33",
-      "score": 5.0,
-      "tong": "Tổng 6",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 109,
-      "rank": 90
     },
     {
       "number": "43",
@@ -9512,21 +9440,8 @@
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 111,
-      "rank": 91
-    },
-    {
-      "number": "47",
-      "score": 5.0,
-      "tong": "Tổng 1",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 127,
-      "rank": 92
+      "nhip": 112,
+      "rank": 84
     },
     {
       "number": "48",
@@ -9538,47 +9453,60 @@
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 230,
-      "rank": 93
+      "nhip": 231,
+      "rank": 85
     },
     {
-      "number": "70",
+      "number": "50",
       "score": 5.0,
-      "tong": "Tổng 7",
+      "tong": "Tổng 5",
       "is_cham_g7": "CÓ",
       "in_pool": false,
       "cham_g7": true,
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 140,
-      "rank": 94
+      "nhip": 195,
+      "rank": 86
     },
     {
-      "number": "74",
+      "number": "55",
       "score": 5.0,
-      "tong": "Tổng 1",
+      "tong": "Tổng 0",
       "is_cham_g7": "CÓ",
       "in_pool": false,
       "cham_g7": true,
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 312,
-      "rank": 95
+      "nhip": 173,
+      "rank": 87
     },
     {
-      "number": "79",
+      "number": "64",
       "score": 5.0,
-      "tong": "Tổng 6",
+      "tong": "Tổng 0",
       "is_cham_g7": "CÓ",
       "in_pool": false,
       "cham_g7": true,
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 123,
-      "rank": 96
+      "nhip": 220,
+      "rank": 88
+    },
+    {
+      "number": "82",
+      "score": 5.0,
+      "tong": "Tổng 0",
+      "is_cham_g7": "CÓ",
+      "in_pool": false,
+      "cham_g7": true,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 246,
+      "rank": 89
     },
     {
       "number": "84",
@@ -9590,34 +9518,8 @@
       "f30": 0,
       "f60": 0,
       "f90": 0,
-      "nhip": 175,
-      "rank": 97
-    },
-    {
-      "number": "92",
-      "score": 5.0,
-      "tong": "Tổng 1",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 213,
-      "rank": 98
-    },
-    {
-      "number": "97",
-      "score": 5.0,
-      "tong": "Tổng 6",
-      "is_cham_g7": "CÓ",
-      "in_pool": false,
-      "cham_g7": true,
-      "f30": 0,
-      "f60": 0,
-      "f90": 0,
-      "nhip": 155,
-      "rank": 99
+      "nhip": 176,
+      "rank": 90
     },
     {
       "number": "98",
@@ -9630,6 +9532,123 @@
       "f60": 0,
       "f90": 0,
       "nhip": 999,
+      "rank": 91
+    },
+    {
+      "number": "66",
+      "score": 3.0,
+      "tong": "Tổng 2",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": false,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 55,
+      "rank": 92
+    },
+    {
+      "number": "87",
+      "score": 3.0,
+      "tong": "Tổng 5",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": false,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 1,
+      "f90": 1,
+      "nhip": 58,
+      "rank": 93
+    },
+    {
+      "number": "61",
+      "score": 1.0,
+      "tong": "Tổng 7",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": false,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 1,
+      "nhip": 67,
+      "rank": 94
+    },
+    {
+      "number": "73",
+      "score": 1.0,
+      "tong": "Tổng 0",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": false,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 1,
+      "nhip": 73,
+      "rank": 95
+    },
+    {
+      "number": "00",
+      "score": 0.0,
+      "tong": "Tổng 0",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": false,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 134,
+      "rank": 96
+    },
+    {
+      "number": "07",
+      "score": 0.0,
+      "tong": "Tổng 7",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": false,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 999,
+      "rank": 97
+    },
+    {
+      "number": "11",
+      "score": 0.0,
+      "tong": "Tổng 2",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": false,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 97,
+      "rank": 98
+    },
+    {
+      "number": "37",
+      "score": 0.0,
+      "tong": "Tổng 0",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": false,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 95,
+      "rank": 99
+    },
+    {
+      "number": "70",
+      "score": 0.0,
+      "tong": "Tổng 7",
+      "is_cham_g7": "KHÔNG",
+      "in_pool": false,
+      "cham_g7": false,
+      "f30": 0,
+      "f60": 0,
+      "f90": 0,
+      "nhip": 141,
       "rank": 100
     }
   ],
@@ -9672,7 +9691,7 @@
     },
     {
       "head": "Đầu 7",
-      "freq": 23
+      "freq": 24
     }
   ],
   "tail_freq_2026": [
@@ -9690,7 +9709,7 @@
     },
     {
       "tail": "Đuôi 7",
-      "freq": 36
+      "freq": 37
     },
     {
       "tail": "Đuôi 9",
@@ -9727,8 +9746,8 @@
       "freq": 40
     },
     {
-      "head": "Đầu 9",
-      "freq": 29
+      "head": "Đầu 1",
+      "freq": 31
     }
   ],
   "top_predicted_tails": [
@@ -9737,12 +9756,12 @@
       "freq": 41
     },
     {
-      "tail": "Đuôi 1",
+      "tail": "Đuôi 9",
       "freq": 35
     },
     {
-      "tail": "Đuôi 2",
-      "freq": 34
+      "tail": "Đuôi 1",
+      "freq": 35
     }
   ],
   "head_scoring_breakdown": [
@@ -9751,7 +9770,7 @@
       {
         "total_score": 12.5,
         "freq_30d": 4,
-        "nhip": 6,
+        "nhip": 7,
         "penalty": 0.0,
         "recovery_bonus": 4.5,
         "cycle_bonus": 0.0,
@@ -9763,7 +9782,117 @@
       {
         "total_score": 12.5,
         "freq_30d": 4,
-        "nhip": 5,
+        "nhip": 6,
+        "penalty": 0.0,
+        "recovery_bonus": 4.5,
+        "cycle_bonus": 0.0,
+        "status_label": "Ngưỡng Phục Hồi 🔥"
+      }
+    ],
+    [
+      "1",
+      {
+        "total_score": 10.5,
+        "freq_30d": 3,
+        "nhip": 4,
+        "penalty": 0.0,
+        "recovery_bonus": 4.5,
+        "cycle_bonus": 0.0,
+        "status_label": "Ngưỡng Phục Hồi 🔥"
+      }
+    ],
+    [
+      "2",
+      {
+        "total_score": 9.0,
+        "freq_30d": 5,
+        "nhip": 2,
+        "penalty": 1.0,
+        "recovery_bonus": 0.0,
+        "cycle_bonus": 0.0,
+        "status_label": "Bình Thường"
+      }
+    ],
+    [
+      "9",
+      {
+        "total_score": 9.0,
+        "freq_30d": 3,
+        "nhip": 11,
+        "penalty": 0.0,
+        "recovery_bonus": 0.0,
+        "cycle_bonus": 3.0,
+        "status_label": "Nhịp Vàng Chu Kỳ 🎯"
+      }
+    ],
+    [
+      "3",
+      {
+        "total_score": 7.0,
+        "freq_30d": 2,
+        "nhip": 8,
+        "penalty": 0.0,
+        "recovery_bonus": 0.0,
+        "cycle_bonus": 3.0,
+        "status_label": "Nhịp Vàng Chu Kỳ 🎯"
+      }
+    ],
+    [
+      "8",
+      {
+        "total_score": 5.5,
+        "freq_30d": 4,
+        "nhip": 1,
+        "penalty": 2.5,
+        "recovery_bonus": 0.0,
+        "cycle_bonus": 0.0,
+        "status_label": "Bão Hòa (Mới Ra)"
+      }
+    ],
+    [
+      "4",
+      {
+        "total_score": 2.0,
+        "freq_30d": 1,
+        "nhip": 3,
+        "penalty": 0.0,
+        "recovery_bonus": 0.0,
+        "cycle_bonus": 0.0,
+        "status_label": "Bình Thường"
+      }
+    ],
+    [
+      "5",
+      {
+        "total_score": 2.0,
+        "freq_30d": 2,
+        "nhip": 26,
+        "penalty": 2.0,
+        "recovery_bonus": 0.0,
+        "cycle_bonus": 0.0,
+        "status_label": "Gan Dài"
+      }
+    ],
+    [
+      "7",
+      {
+        "total_score": 0.0,
+        "freq_30d": 2,
+        "nhip": 0,
+        "penalty": 4.0,
+        "recovery_bonus": 0.0,
+        "cycle_bonus": 0.0,
+        "status_label": "Bão Hòa (Mới Ra)"
+      }
+    ]
+  ],
+  "tail_scoring_breakdown": [
+    [
+      "4",
+      {
+        "total_score": 12.5,
+        "freq_30d": 4,
+        "nhip": 7,
         "penalty": 0.0,
         "recovery_bonus": 4.5,
         "cycle_bonus": 0.0,
@@ -9773,9 +9902,21 @@
     [
       "9",
       {
+        "total_score": 10.0,
+        "freq_30d": 5,
+        "nhip": 3,
+        "penalty": 0.0,
+        "recovery_bonus": 0.0,
+        "cycle_bonus": 0.0,
+        "status_label": "Bình Thường"
+      }
+    ],
+    [
+      "1",
+      {
         "total_score": 9.0,
         "freq_30d": 3,
-        "nhip": 10,
+        "nhip": 11,
         "penalty": 0.0,
         "recovery_bonus": 0.0,
         "cycle_bonus": 3.0,
@@ -9783,7 +9924,7 @@
       }
     ],
     [
-      "2",
+      "5",
       {
         "total_score": 7.5,
         "freq_30d": 5,
@@ -9795,11 +9936,11 @@
       }
     ],
     [
-      "3",
+      "0",
       {
         "total_score": 7.0,
         "freq_30d": 2,
-        "nhip": 7,
+        "nhip": 5,
         "penalty": 0.0,
         "recovery_bonus": 3.0,
         "cycle_bonus": 0.0,
@@ -9807,84 +9948,10 @@
       }
     ],
     [
-      "1",
+      "2",
       {
-        "total_score": 6.0,
-        "freq_30d": 3,
-        "nhip": 3,
-        "penalty": 0.0,
-        "recovery_bonus": 0.0,
-        "cycle_bonus": 0.0,
-        "status_label": "Bình Thường"
-      }
-    ],
-    [
-      "5",
-      {
-        "total_score": 4.0,
+        "total_score": 7.0,
         "freq_30d": 2,
-        "nhip": 25,
-        "penalty": 0.0,
-        "recovery_bonus": 0.0,
-        "cycle_bonus": 0.0,
-        "status_label": "Bình Thường"
-      }
-    ],
-    [
-      "7",
-      {
-        "total_score": 4.0,
-        "freq_30d": 2,
-        "nhip": 19,
-        "penalty": 0.0,
-        "recovery_bonus": 0.0,
-        "cycle_bonus": 0.0,
-        "status_label": "Bình Thường"
-      }
-    ],
-    [
-      "8",
-      {
-        "total_score": 4.0,
-        "freq_30d": 4,
-        "nhip": 0,
-        "penalty": 4.0,
-        "recovery_bonus": 0.0,
-        "cycle_bonus": 0.0,
-        "status_label": "Bão Hòa (Mới Ra)"
-      }
-    ],
-    [
-      "4",
-      {
-        "total_score": 1.0,
-        "freq_30d": 1,
-        "nhip": 2,
-        "penalty": 1.0,
-        "recovery_bonus": 0.0,
-        "cycle_bonus": 0.0,
-        "status_label": "Bình Thường"
-      }
-    ]
-  ],
-  "tail_scoring_breakdown": [
-    [
-      "4",
-      {
-        "total_score": 12.5,
-        "freq_30d": 4,
-        "nhip": 6,
-        "penalty": 0.0,
-        "recovery_bonus": 4.5,
-        "cycle_bonus": 0.0,
-        "status_label": "Ngưỡng Phục Hồi 🔥"
-      }
-    ],
-    [
-      "1",
-      {
-        "total_score": 9.0,
-        "freq_30d": 3,
         "nhip": 10,
         "penalty": 0.0,
         "recovery_bonus": 0.0,
@@ -9893,22 +9960,10 @@
       }
     ],
     [
-      "2",
+      "3",
       {
-        "total_score": 9.0,
-        "freq_30d": 3,
-        "nhip": 9,
-        "penalty": 0.0,
-        "recovery_bonus": 0.0,
-        "cycle_bonus": 3.0,
-        "status_label": "Nhịp Vàng Chu Kỳ 🎯"
-      }
-    ],
-    [
-      "9",
-      {
-        "total_score": 9.0,
-        "freq_30d": 5,
+        "total_score": 7.0,
+        "freq_30d": 4,
         "nhip": 2,
         "penalty": 1.0,
         "recovery_bonus": 0.0,
@@ -9917,7 +9972,7 @@
       }
     ],
     [
-      "0",
+      "6",
       {
         "total_score": 7.0,
         "freq_30d": 2,
@@ -9933,7 +9988,7 @@
       {
         "total_score": 7.0,
         "freq_30d": 2,
-        "nhip": 5,
+        "nhip": 6,
         "penalty": 0.0,
         "recovery_bonus": 3.0,
         "cycle_bonus": 0.0,
@@ -9941,51 +9996,15 @@
       }
     ],
     [
-      "5",
+      "7",
       {
-        "total_score": 6.0,
-        "freq_30d": 5,
+        "total_score": -2.0,
+        "freq_30d": 1,
         "nhip": 0,
         "penalty": 4.0,
         "recovery_bonus": 0.0,
         "cycle_bonus": 0.0,
         "status_label": "Bão Hòa (Mới Ra)"
-      }
-    ],
-    [
-      "3",
-      {
-        "total_score": 5.5,
-        "freq_30d": 4,
-        "nhip": 1,
-        "penalty": 2.5,
-        "recovery_bonus": 0.0,
-        "cycle_bonus": 0.0,
-        "status_label": "Bão Hòa (Mới Ra)"
-      }
-    ],
-    [
-      "6",
-      {
-        "total_score": 4.0,
-        "freq_30d": 2,
-        "nhip": 3,
-        "penalty": 0.0,
-        "recovery_bonus": 0.0,
-        "cycle_bonus": 0.0,
-        "status_label": "Bình Thường"
-      }
-    ],
-    [
-      "7",
-      {
-        "total_score": -2.0,
-        "freq_30d": 0,
-        "nhip": 32,
-        "penalty": 2.0,
-        "recovery_bonus": 0.0,
-        "cycle_bonus": 0.0,
-        "status_label": "Gan Dài"
       }
     ]
   ],
@@ -13359,290 +13378,238 @@
       "tail": "Đuôi 5",
       "pred_nums": "00, 02, 04, 05, 07, 09, 13, 14, 16, 18, 19, 20, 22, 23, 25, 27, 28, 31, 32, 34, 36, 37, 39, 40, 41, 43, 45, 46, 48, 49, 50, 52, 54, 55, 57, 59, 61, 63, 64, 66, 68, 69, 70, 72, 73, 75, 77, 78, 81, 82, 84, 86, 87, 89, 90, 91, 93, 95, 96, 98",
       "result": "TRƯỢT ❌"
+    },
+    {
+      "stt": 338,
+      "date": "Thứ Ba ngày 08-12-2026",
+      "db": "42177",
+      "de": "77",
+      "head": "Đầu 7",
+      "tail": "Đuôi 7",
+      "pred_nums": "00, 02, 03, 04, 05, 08, 12, 14, 15, 16, 17, 18, 19, 20, 21, 23, 26, 28, 29, 30, 32, 35, 37, 38, 39, 41, 44, 46, 49, 50, 51, 53, 55, 56, 58, 60, 62, 64, 65, 67, 68, 69, 71, 72, 73, 76, 78, 80, 81, 82, 83, 85, 86, 87, 88, 89, 91, 94, 96, 99",
+      "result": "TRƯỢT ❌"
     }
   ],
   "total_hits_2026": 210,
-  "hit_rate_2026": 62.31,
+  "hit_rate_2026": 62.13,
   "frame_stats": {
     "1": {
       "hits": 210,
-      "evals": 337,
-      "rate": 62.31
+      "evals": 338,
+      "rate": 62.13
     },
     "2": {
-      "hits": 256,
-      "evals": 335,
-      "rate": 76.42
+      "hits": 257,
+      "evals": 336,
+      "rate": 76.49
     },
     "3": {
-      "hits": 282,
-      "evals": 335,
-      "rate": 84.18
+      "hits": 283,
+      "evals": 336,
+      "rate": 84.23
     }
   },
   "adaptive_frame": {
-    "last_completed_date": "Thứ Ba ngày 08-12-2026",
-    "last_completed_de": "85",
+    "last_completed_date": "Thứ Tư ngày 09-12-2026",
+    "last_completed_de": "77",
     "hit_n1_latest": false,
     "current_active_day": 2,
-    "last_result": "Kỳ gần nhất (Thứ Ba ngày 08-12-2026) Đề về 85: ❌ TRƯỢT N1 → GIỮ NGUYÊN KHUNG, ĐÁNH N2 (36 SỐ)",
+    "last_result": "Kỳ gần nhất (Thứ Tư ngày 09-12-2026) Đề về 77: ❌ TRƯỢT N1 → GIỮ NGUYÊN KHUNG, ĐÁNH N2 (36 SỐ)",
     "status_badge": "ĐANG ĐÁNH N2 (36 SỐ)",
     "dan_n1": [
-      "00",
+      "01",
       "02",
       "03",
       "04",
-      "05",
+      "06",
       "08",
+      "09",
+      "10",
       "12",
-      "14",
       "15",
-      "16",
       "17",
-      "18",
-      "19",
       "20",
       "21",
+      "22",
       "23",
+      "24",
       "26",
-      "28",
+      "27",
       "29",
       "30",
-      "32",
+      "33",
       "35",
-      "37",
       "38",
       "39",
-      "41",
+      "40",
+      "42",
       "44",
-      "46",
+      "45",
+      "47",
       "49",
-      "50",
       "51",
       "53",
-      "55",
+      "54",
+      "56",
+      "58",
+      "59",
+      "60",
+      "62",
+      "63",
+      "65",
+      "67",
+      "68",
+      "71",
+      "72",
+      "74",
+      "76",
+      "77",
+      "79",
+      "80",
+      "83",
+      "85",
+      "86",
+      "88",
+      "90",
+      "91",
+      "92",
+      "94",
+      "95",
+      "97",
+      "99"
+    ],
+    "dan_n2": [
+      "01",
+      "03",
+      "04",
+      "06",
+      "08",
+      "09",
+      "10",
+      "12",
+      "15",
+      "17",
+      "21",
+      "26",
+      "29",
+      "30",
+      "35",
+      "38",
+      "40",
+      "42",
+      "44",
+      "49",
+      "51",
+      "53",
       "56",
       "58",
       "60",
       "62",
-      "64",
       "65",
       "67",
       "68",
-      "69",
       "71",
       "72",
-      "73",
       "76",
-      "78",
       "80",
-      "81",
-      "82",
+      "83",
+      "90",
+      "94"
+    ],
+    "dan_n3": [
+      "01",
+      "09",
+      "10",
+      "24",
+      "27",
+      "44",
+      "47",
+      "51",
+      "53",
+      "54",
+      "56",
+      "58",
+      "59",
+      "60",
+      "62",
+      "63",
+      "65",
+      "67",
+      "68",
+      "71",
+      "72",
+      "74",
+      "76",
+      "79",
+      "80",
       "83",
       "85",
       "86",
-      "87",
       "88",
-      "89",
+      "90",
       "91",
+      "92",
       "94",
-      "96",
+      "95",
+      "97",
       "99"
     ],
-    "dan_n2": [
-      "00",
-      "02",
-      "03",
-      "04",
-      "05",
-      "08",
-      "12",
-      "14",
-      "17",
-      "18",
-      "19",
-      "20",
-      "21",
-      "23",
-      "26",
-      "28",
-      "32",
-      "35",
-      "37",
-      "41",
-      "46",
-      "49",
-      "50",
-      "53",
-      "62",
-      "64",
-      "68",
-      "69",
-      "73",
-      "78",
-      "82",
-      "86",
-      "87",
-      "91",
-      "94",
-      "96"
-    ],
-    "dan_n3": [
-      "03",
-      "04",
-      "08",
-      "12",
-      "19",
-      "21",
-      "26",
-      "30",
-      "35",
-      "37",
-      "41",
-      "49",
-      "50",
-      "53",
-      "55",
-      "58",
-      "62",
-      "64",
-      "67",
-      "68",
-      "69",
-      "71",
-      "72",
-      "73",
-      "76",
-      "78",
-      "80",
-      "81",
-      "82",
-      "85",
-      "86",
-      "87",
-      "91",
-      "94",
-      "96",
-      "99"
-    ],
-    "bt_n1": "26",
+    "bt_n1": "01",
     "tt_n1": [
-      "26",
-      "91",
-      "04",
-      "46"
+      "01",
+      "40",
+      "29",
+      "09"
     ],
     "d9_n1": [
       "04",
-      "02",
-      "64",
-      "62",
-      "94",
-      "91",
-      "26",
-      "46",
-      "19"
+      "09",
+      "01",
+      "10",
+      "40",
+      "29",
+      "21",
+      "15",
+      "12"
     ],
-    "bt_n2": "46",
+    "bt_n2": "04",
     "tt_n2": [
-      "46",
-      "91",
       "04",
-      "26"
+      "29",
+      "15",
+      "01"
     ],
     "d9_n2": [
       "04",
-      "02",
-      "64",
-      "62",
-      "94",
-      "91",
-      "46",
-      "19",
-      "26"
+      "09",
+      "01",
+      "29",
+      "21",
+      "15",
+      "12",
+      "26",
+      "35"
     ],
-    "bt_n3": "91",
+    "bt_n3": "90",
     "tt_n3": [
-      "91",
-      "62",
-      "53",
-      "64"
+      "90",
+      "51",
+      "65",
+      "60"
     ],
     "d9_n3": [
-      "04",
-      "64",
-      "62",
-      "94",
-      "91",
-      "53",
+      "09",
+      "01",
+      "90",
+      "51",
+      "65",
+      "56",
+      "60",
       "67",
-      "78",
-      "69"
+      "74"
     ],
-    "stl_pair": "18, 26",
+    "stl_pair": "24, 44",
     "date_to_dan60_map": {
-      "Thứ năm ngày 10-09-2026": [
-        "00",
-        "02",
-        "03",
-        "04",
-        "05",
-        "07",
-        "08",
-        "09",
-        "11",
-        "12",
-        "13",
-        "14",
-        "16",
-        "17",
-        "18",
-        "20",
-        "21",
-        "22",
-        "23",
-        "25",
-        "26",
-        "30",
-        "34",
-        "35",
-        "37",
-        "39",
-        "40",
-        "41",
-        "43",
-        "44",
-        "45",
-        "46",
-        "48",
-        "50",
-        "52",
-        "54",
-        "57",
-        "58",
-        "61",
-        "62",
-        "63",
-        "64",
-        "66",
-        "67",
-        "68",
-        "70",
-        "71",
-        "72",
-        "75",
-        "76",
-        "78",
-        "80",
-        "84",
-        "85",
-        "87",
-        "89",
-        "90",
-        "93",
-        "96",
-        "98"
-      ],
       "Thứ sáu ngày 11-09-2026": [
         "00",
         "03",
@@ -19160,47 +19127,71 @@
         "95",
         "96",
         "98"
+      ],
+      "Thứ Tư ngày 09-12-2026": [
+        "00",
+        "02",
+        "03",
+        "04",
+        "05",
+        "08",
+        "12",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "23",
+        "26",
+        "28",
+        "29",
+        "30",
+        "32",
+        "35",
+        "37",
+        "38",
+        "39",
+        "41",
+        "44",
+        "46",
+        "49",
+        "50",
+        "51",
+        "53",
+        "55",
+        "56",
+        "58",
+        "60",
+        "62",
+        "64",
+        "65",
+        "67",
+        "68",
+        "69",
+        "71",
+        "72",
+        "73",
+        "76",
+        "78",
+        "80",
+        "81",
+        "82",
+        "83",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89",
+        "91",
+        "94",
+        "96",
+        "99"
       ]
     },
     "date_to_dan_n2_map": {
-      "Thứ tư ngày 09-09-2026": [
-        "01",
-        "02",
-        "07",
-        "08",
-        "10",
-        "11",
-        "16",
-        "17",
-        "20",
-        "21",
-        "25",
-        "33",
-        "34",
-        "38",
-        "39",
-        "42",
-        "43",
-        "47",
-        "48",
-        "52",
-        "57",
-        "58",
-        "61",
-        "66",
-        "67",
-        "70",
-        "71",
-        "75",
-        "76",
-        "80",
-        "83",
-        "84",
-        "85",
-        "89",
-        "93",
-        "98"
-      ],
       "Thứ năm ngày 10-09-2026": [
         "02",
         "07",
@@ -22582,6 +22573,44 @@
         "95",
         "96",
         "97"
+      ],
+      "Thứ Ba ngày 08-12-2026": [
+        "04",
+        "05",
+        "14",
+        "18",
+        "19",
+        "28",
+        "32",
+        "39",
+        "40",
+        "41",
+        "46",
+        "50",
+        "52",
+        "54",
+        "55",
+        "57",
+        "59",
+        "61",
+        "63",
+        "64",
+        "68",
+        "69",
+        "72",
+        "73",
+        "78",
+        "81",
+        "82",
+        "84",
+        "86",
+        "87",
+        "89",
+        "90",
+        "91",
+        "93",
+        "95",
+        "96"
       ]
     }
   },
@@ -54075,60 +54104,154 @@
         "65",
         "58"
       ]
+    },
+    {
+      "stt": 336,
+      "start_date": "Chủ Nhật ngày 06-12-2026",
+      "date_n1": "Thứ Hai ngày 07-12-2026",
+      "date_n2": "Thứ Ba ngày 08-12-2026",
+      "date_n3": "Thứ Tư ngày 09-12-2026",
+      "de_n1": "23",
+      "hit_n1": "Trúng",
+      "de_n2": "85",
+      "hit_n2": "Không",
+      "de_n3": "77",
+      "hit_n3": "Không",
+      "stl_pair": "04, 05",
+      "stl_hit": "TRƯỢT ❌",
+      "frame_result": "TRÚNG N1 🎯",
+      "pred_n1": "00, 01, 04, 05, 06, 09, 12, 13, 14, 15, 18, 19, 22, 23, 24, 27, 28, 29, 31, 32, 36, 37, 38, 39, 40, 41, 42, 45, 46, 47, 50, 51, 54, 55, 56, 59, 60, 63, 64, 65, 68, 69, 72, 73, 74, 77, 78, 79, 81, 82, 83, 86, 87, 88, 90, 91, 92, 95, 96, 97",
+      "pred_n2": "04, 05, 14, 18, 19, 28, 32, 39, 40, 41, 46, 50, 52, 54, 55, 57, 59, 61, 63, 64, 68, 69, 72, 73, 78, 81, 82, 84, 86, 87, 89, 90, 91, 93, 95, 96",
+      "pred_n3": "00, 03, 04, 05, 08, 12, 14, 17, 18, 19, 21, 23, 26, 28, 29, 32, 35, 37, 41, 46, 50, 53, 62, 64, 67, 68, 69, 73, 78, 81, 82, 86, 87, 91, 94, 96",
+      "sz_n1": 60,
+      "sz_n2": 36,
+      "sz_n3": 36,
+      "bt_n1": "04",
+      "tt_n1": [
+        "04",
+        "82",
+        "50",
+        "95"
+      ],
+      "d9_n1": [
+        "04",
+        "05",
+        "24",
+        "22",
+        "82",
+        "50",
+        "95",
+        "54",
+        "59"
+      ],
+      "bt_n2": "64",
+      "tt_n2": [
+        "64",
+        "81",
+        "50",
+        "04"
+      ],
+      "d9_n2": [
+        "04",
+        "05",
+        "64",
+        "61",
+        "84",
+        "81",
+        "46",
+        "50",
+        "69"
+      ],
+      "bt_n3": "46",
+      "tt_n3": [
+        "46",
+        "91",
+        "04",
+        "12"
+      ],
+      "d9_n3": [
+        "04",
+        "64",
+        "62",
+        "94",
+        "91",
+        "46",
+        "19",
+        "12",
+        "26"
+      ],
+      "active_bt": "04",
+      "active_tt": [
+        "04",
+        "82",
+        "50",
+        "95"
+      ],
+      "active_d9": [
+        "04",
+        "05",
+        "24",
+        "22",
+        "82",
+        "50",
+        "95",
+        "54",
+        "59"
+      ]
     }
   ],
   "frame3_summary": {
-    "total_frames": 335,
-    "n1_hits": 209,
+    "total_frames": 336,
+    "n1_hits": 210,
     "n2_hits": 47,
     "n3_hits": 26,
     "n2_super_hits": 47,
     "n3_super_hits": 26,
     "n2_n3_super_hits": 73,
-    "n2_n3_super_rate": 21.79,
+    "n2_n3_super_rate": 21.73,
     "n2_n3_super_rate_when_miss_n1": 57.94,
     "stl_hits": 21,
-    "stl_rate": 6.27,
-    "total_frame_hits": 282,
-    "frame_hit_rate": 84.18,
+    "stl_rate": 6.25,
+    "total_frame_hits": 283,
+    "frame_hit_rate": 84.23,
     "frame_misses": 53,
-    "frame_miss_rate": 15.82
+    "frame_miss_rate": 15.77
   },
   "top3_dau_duoi_summary": {
-    "total_evals": 337,
-    "total_f3_evals": 335,
+    "total_evals": 338,
+    "total_f3_evals": 336,
     "head_hits_1day": 102,
-    "head_rate_1day": 30.27,
+    "head_rate_1day": 30.18,
     "tail_hits_1day": 88,
-    "tail_rate_1day": 26.11,
+    "tail_rate_1day": 26.04,
     "combined_hits_1day": 26,
-    "combined_rate_1day": 7.72,
+    "combined_rate_1day": 7.69,
     "either_hits_1day": 164,
-    "either_rate_1day": 48.66,
-    "f3_head_hits": 230,
-    "f3_head_rate": 68.66,
-    "f3_tail_hits": 198,
-    "f3_tail_rate": 59.1,
-    "f3_combined_hits": 75,
-    "f3_combined_rate": 22.39,
+    "either_rate_1day": 48.52,
+    "f3_head_hits": 231,
+    "f3_head_rate": 68.75,
+    "f3_tail_hits": 199,
+    "f3_tail_rate": 59.23,
+    "f3_combined_hits": 76,
+    "f3_combined_rate": 22.62,
     "top4_head_hits_1day": 133,
-    "top4_head_rate_1day": 39.47,
+    "top4_head_rate_1day": 39.35,
     "top4_tail_hits_1day": 116,
-    "top4_tail_rate_1day": 34.42,
+    "top4_tail_rate_1day": 34.32,
     "top4_comb_hits_1day": 45,
-    "top4_comb_rate_1day": 13.35,
-    "f3_top4_head_rate": 79.1,
-    "f3_top4_tail_rate": 72.84,
-    "f3_top4_comb_rate": 36.72,
+    "top4_comb_rate_1day": 13.31,
+    "f3_top4_head_rate": 79.17,
+    "f3_top4_tail_rate": 72.92,
+    "f3_top4_comb_rate": 36.9,
     "top5_head_hits_1day": 167,
-    "top5_head_rate_1day": 49.55,
+    "top5_head_rate_1day": 49.41,
     "top5_tail_hits_1day": 150,
-    "top5_tail_rate_1day": 44.51,
+    "top5_tail_rate_1day": 44.38,
     "top5_comb_hits_1day": 74,
-    "top5_comb_rate_1day": 21.96,
-    "f3_top5_head_rate": 87.46,
-    "f3_top5_tail_rate": 81.79,
-    "f3_top5_comb_rate": 52.84
+    "top5_comb_rate_1day": 21.89,
+    "f3_top5_head_rate": 87.5,
+    "f3_top5_tail_rate": 81.85,
+    "f3_top5_comb_rate": 52.98
   },
   "history_top3_dau_duoi_records": [
     {
@@ -59169,7 +59292,7 @@
       "result_tail_1day": "TRƯỢT ❌",
       "pred_9_nums": "02, 04, 05, 22, 24, 25, 82, 84, 85",
       "result_combined_1day": "TRƯỢT ❌",
-      "result_combined_3day": "TRƯỢT KHUNG ❌"
+      "result_combined_3day": "TRÚNG KHUNG 🎯"
     },
     {
       "stt": 337,
@@ -59185,14 +59308,29 @@
       "pred_9_nums": "01, 04, 05, 61, 64, 65, 81, 84, 85",
       "result_combined_1day": "TRÚNG 🎯",
       "result_combined_3day": "TRƯỢT KHUNG ❌"
+    },
+    {
+      "stt": 338,
+      "date": "Thứ Ba ngày 08-12-2026",
+      "db": "42177",
+      "de": "77",
+      "head": "7",
+      "tail": "7",
+      "pred_heads": "0, 6, 9",
+      "result_head_1day": "TRƯỢT ❌",
+      "pred_tails": "4, 1, 2",
+      "result_tail_1day": "TRƯỢT ❌",
+      "pred_9_nums": "01, 02, 04, 61, 62, 64, 91, 92, 94",
+      "result_combined_1day": "TRƯỢT ❌",
+      "result_combined_3day": "TRƯỢT KHUNG ❌"
     }
   ],
   "head_digit_performance": [
     {
       "digit": "0",
-      "recs": 71,
+      "recs": 72,
       "hits": 5,
-      "rate": 7.04
+      "rate": 6.94
     },
     {
       "digit": "1",
@@ -59226,9 +59364,9 @@
     },
     {
       "digit": "6",
-      "recs": 135,
+      "recs": 136,
       "hits": 12,
-      "rate": 8.89
+      "rate": 8.82
     },
     {
       "digit": "7",
@@ -59244,9 +59382,9 @@
     },
     {
       "digit": "9",
-      "recs": 70,
+      "recs": 71,
       "hits": 7,
-      "rate": 10.0
+      "rate": 9.86
     }
   ],
   "tail_digit_performance": [
@@ -59258,15 +59396,15 @@
     },
     {
       "digit": "1",
-      "recs": 121,
+      "recs": 122,
       "hits": 10,
-      "rate": 8.26
+      "rate": 8.2
     },
     {
       "digit": "2",
-      "recs": 100,
+      "recs": 101,
       "hits": 9,
-      "rate": 9.0
+      "rate": 8.91
     },
     {
       "digit": "3",
@@ -59276,9 +59414,9 @@
     },
     {
       "digit": "4",
-      "recs": 131,
+      "recs": 132,
       "hits": 14,
-      "rate": 10.69
+      "rate": 10.61
     },
     {
       "digit": "5",
@@ -59313,6 +59451,36 @@
   ],
   "top_20_3d": [
     {
+      "number_3d": "004",
+      "cang_3d": 0,
+      "de_2d": "04",
+      "score": 56.4
+    },
+    {
+      "number_3d": "204",
+      "cang_3d": 2,
+      "de_2d": "04",
+      "score": 56.4
+    },
+    {
+      "number_3d": "404",
+      "cang_3d": 4,
+      "de_2d": "04",
+      "score": 56.4
+    },
+    {
+      "number_3d": "504",
+      "cang_3d": 5,
+      "de_2d": "04",
+      "score": 56.4
+    },
+    {
+      "number_3d": "704",
+      "cang_3d": 7,
+      "de_2d": "04",
+      "score": 56.4
+    },
+    {
       "number_3d": "021",
       "cang_3d": 0,
       "de_2d": "21",
@@ -59343,66 +59511,6 @@
       "score": 52.8
     },
     {
-      "number_3d": "091",
-      "cang_3d": 0,
-      "de_2d": "91",
-      "score": 52.8
-    },
-    {
-      "number_3d": "291",
-      "cang_3d": 2,
-      "de_2d": "91",
-      "score": 52.8
-    },
-    {
-      "number_3d": "491",
-      "cang_3d": 4,
-      "de_2d": "91",
-      "score": 52.8
-    },
-    {
-      "number_3d": "591",
-      "cang_3d": 5,
-      "de_2d": "91",
-      "score": 52.8
-    },
-    {
-      "number_3d": "791",
-      "cang_3d": 7,
-      "de_2d": "91",
-      "score": 52.8
-    },
-    {
-      "number_3d": "004",
-      "cang_3d": 0,
-      "de_2d": "04",
-      "score": 50.4
-    },
-    {
-      "number_3d": "204",
-      "cang_3d": 2,
-      "de_2d": "04",
-      "score": 50.4
-    },
-    {
-      "number_3d": "404",
-      "cang_3d": 4,
-      "de_2d": "04",
-      "score": 50.4
-    },
-    {
-      "number_3d": "504",
-      "cang_3d": 5,
-      "de_2d": "04",
-      "score": 50.4
-    },
-    {
-      "number_3d": "704",
-      "cang_3d": 7,
-      "de_2d": "04",
-      "score": 50.4
-    },
-    {
       "number_3d": "012",
       "cang_3d": 0,
       "de_2d": "12",
@@ -59431,9 +59539,99 @@
       "cang_3d": 7,
       "de_2d": "12",
       "score": 50.4
+    },
+    {
+      "number_3d": "015",
+      "cang_3d": 0,
+      "de_2d": "15",
+      "score": 50.4
+    },
+    {
+      "number_3d": "215",
+      "cang_3d": 2,
+      "de_2d": "15",
+      "score": 50.4
+    },
+    {
+      "number_3d": "415",
+      "cang_3d": 4,
+      "de_2d": "15",
+      "score": 50.4
+    },
+    {
+      "number_3d": "515",
+      "cang_3d": 5,
+      "de_2d": "15",
+      "score": 50.4
+    },
+    {
+      "number_3d": "715",
+      "cang_3d": 7,
+      "de_2d": "15",
+      "score": 50.4
     }
   ],
   "top_20_4d": [
+    {
+      "number_4d": "0004",
+      "cang_4d": 0,
+      "num_3d": "004",
+      "score": 62.0
+    },
+    {
+      "number_4d": "2004",
+      "cang_4d": 2,
+      "num_3d": "004",
+      "score": 62.0
+    },
+    {
+      "number_4d": "0204",
+      "cang_4d": 0,
+      "num_3d": "204",
+      "score": 62.0
+    },
+    {
+      "number_4d": "2204",
+      "cang_4d": 2,
+      "num_3d": "204",
+      "score": 62.0
+    },
+    {
+      "number_4d": "0404",
+      "cang_4d": 0,
+      "num_3d": "404",
+      "score": 62.0
+    },
+    {
+      "number_4d": "2404",
+      "cang_4d": 2,
+      "num_3d": "404",
+      "score": 62.0
+    },
+    {
+      "number_4d": "0504",
+      "cang_4d": 0,
+      "num_3d": "504",
+      "score": 62.0
+    },
+    {
+      "number_4d": "2504",
+      "cang_4d": 2,
+      "num_3d": "504",
+      "score": 62.0
+    },
+    {
+      "number_4d": "0704",
+      "cang_4d": 0,
+      "num_3d": "704",
+      "score": 62.0
+    },
+    {
+      "number_4d": "2704",
+      "cang_4d": 2,
+      "num_3d": "704",
+      "score": 62.0
+    },
     {
       "number_4d": "0021",
       "cang_4d": 0,
@@ -59492,66 +59690,6 @@
       "number_4d": "2721",
       "cang_4d": 2,
       "num_3d": "721",
-      "score": 58.1
-    },
-    {
-      "number_4d": "0091",
-      "cang_4d": 0,
-      "num_3d": "091",
-      "score": 58.1
-    },
-    {
-      "number_4d": "2091",
-      "cang_4d": 2,
-      "num_3d": "091",
-      "score": 58.1
-    },
-    {
-      "number_4d": "0291",
-      "cang_4d": 0,
-      "num_3d": "291",
-      "score": 58.1
-    },
-    {
-      "number_4d": "2291",
-      "cang_4d": 2,
-      "num_3d": "291",
-      "score": 58.1
-    },
-    {
-      "number_4d": "0491",
-      "cang_4d": 0,
-      "num_3d": "491",
-      "score": 58.1
-    },
-    {
-      "number_4d": "2491",
-      "cang_4d": 2,
-      "num_3d": "491",
-      "score": 58.1
-    },
-    {
-      "number_4d": "0591",
-      "cang_4d": 0,
-      "num_3d": "591",
-      "score": 58.1
-    },
-    {
-      "number_4d": "2591",
-      "cang_4d": 2,
-      "num_3d": "591",
-      "score": 58.1
-    },
-    {
-      "number_4d": "0791",
-      "cang_4d": 0,
-      "num_3d": "791",
-      "score": 58.1
-    },
-    {
-      "number_4d": "2791",
-      "cang_4d": 2,
-      "num_3d": "791",
       "score": 58.1
     }
   ],
@@ -63599,6 +63737,18 @@
       "result_3d_matrix": "TRƯỢT ❌",
       "pred_4d_top20": "... (200 số)",
       "result_4d": "TRƯỢT ❌"
+    },
+    {
+      "stt": 338,
+      "date": "Thứ Ba ngày 08-12-2026",
+      "db": "42177",
+      "actual_3d": "177",
+      "actual_4d": "2177",
+      "pred_3d_top20": "002, 003, 004, 012, 014, 015, 016, 020, 021, 023... (100 số)",
+      "result_3d_top20": "TRƯỢT ❌",
+      "result_3d_matrix": "TRƯỢT ❌",
+      "pred_4d_top20": "... (200 số)",
+      "result_4d": "TRƯỢT ❌"
     }
   ],
   "dow_model": {
@@ -63619,17 +63769,17 @@
         }
       },
       "1": {
-        "total_evals": 47,
+        "total_evals": 48,
         "ranking": [
+          "g7_1",
           "g7_2",
           "g7_3",
-          "g7_1",
           "g7_4"
         ],
         "hits_map": {
           "g7_2": 10,
           "g7_3": 10,
-          "g7_1": 9,
+          "g7_1": 10,
           "g7_4": 6
         }
       },
@@ -76788,7 +76938,7 @@
         ],
         "hit_1d": "TRÚNG N1 🎯",
         "hit_ha_so": "TRƯỢT ❌",
-        "res_f3": "TRƯỢT KHUNG ❌"
+        "res_f3": "TRÚNG N1 🎯"
       },
       {
         "stt": 337,
@@ -76828,6 +76978,45 @@
         "hit_1d": "TRƯỢT ❌",
         "hit_ha_so": "TRƯỢT ❌",
         "res_f3": "TRƯỢT KHUNG ❌"
+      },
+      {
+        "stt": 338,
+        "date": "Thứ Tư ngày 09-12-2026",
+        "dow_name": "Thứ Ba",
+        "db": "42177",
+        "de": "77",
+        "g7_top2": "G7.3, G7.4",
+        "target_sums_str": "Tổng 0, Tổng 3, Tổng 4, Tổng 5, Tổng 8, Tổng 9",
+        "cham_str": "01235678",
+        "corner_str": "Tổng 3-Bóng 8",
+        "dan_size": 60,
+        "dan_str": "00, 03, 04, 05, 08, 09, 12, 13, 14, 17, 18, 19, 21, 22, 23, 26, 27, 28, 30, 31, 32, 35, 36, 37, 40, 41, 44, 45, 46, 49, 50, 53, 54, 55, 58, 59, 62, 63, 64, 67, 68, 69, 71, 72, 73, 76, 77, 78, 80, 81, 82, 85, 86, 87, 90, 91, 94, 95, 96, 99",
+        "dan_ha_so_str": "03, 08, 12, 14, 17, 21, 23, 26, 28, 32, 35, 46, 53, 67, 69, 73, 78, 85, 87, 91",
+        "dan_ha_so_ranked": [
+          "03",
+          "08",
+          "12",
+          "14",
+          "17",
+          "21",
+          "23",
+          "26",
+          "28",
+          "32",
+          "35",
+          "46",
+          "53",
+          "67",
+          "69",
+          "73",
+          "78",
+          "85",
+          "87",
+          "91"
+        ],
+        "hit_1d": "TRÚNG N1 🎯",
+        "hit_ha_so": "TRƯỢT ❌",
+        "res_f3": "TRƯỢT KHUNG ❌"
       }
     ],
     "dow_summary_stats": {
@@ -76859,7 +77048,7 @@
         "evals": 49,
         "hits_1d": 27,
         "hits_ha_so": 7,
-        "hits_f3": 48,
+        "hits_f3": 49,
         "tot_dan_sz": 3062,
         "tot_ha_sz": 972
       },
@@ -76872,12 +77061,12 @@
         "tot_ha_sz": 956
       },
       "1": {
-        "evals": 47,
-        "hits_1d": 28,
+        "evals": 48,
+        "hits_1d": 29,
         "hits_ha_so": 12,
         "hits_f3": 46,
-        "tot_dan_sz": 2926,
-        "tot_ha_sz": 940
+        "tot_dan_sz": 2986,
+        "tot_ha_sz": 960
       },
       "2": {
         "evals": 47,
@@ -76888,136 +77077,125 @@
         "tot_ha_sz": 940
       }
     },
-    "hits_1d_total": 206,
+    "hits_1d_total": 207,
     "hits_ha_so_total": 62,
-    "hits_f3_total": 330,
-    "total_dan_sz_all": 20952,
-    "total_ha_sz_all": 6716,
-    "total_evals": 337,
-    "next_dow_name": "Thứ Tư",
+    "hits_f3_total": 331,
+    "total_dan_sz_all": 21012,
+    "total_ha_sz_all": 6736,
+    "total_evals": 338,
+    "next_dow_name": "Thứ Năm",
     "top2_next_g": [
-      "g7_3",
-      "g7_4"
+      "g7_2",
+      "g7_1"
     ],
     "next_target_sums": [
-      0,
+      1,
       3,
       4,
-      5,
+      6,
       8,
       9
     ],
     "next_cham_set": [
       0,
-      1,
       2,
-      3,
+      4,
       5,
-      6,
       7,
-      8
+      9
     ],
     "corner_sum_next": 3,
     "corner_bong_next": 8,
     "next_dan_giao_thoa": [
-      "00",
+      "01",
       "03",
       "04",
-      "05",
+      "06",
       "08",
       "09",
+      "10",
       "12",
-      "13",
-      "14",
+      "15",
       "17",
-      "18",
-      "19",
       "21",
       "22",
-      "23",
+      "24",
       "26",
       "27",
-      "28",
+      "29",
       "30",
-      "31",
-      "32",
+      "33",
       "35",
-      "36",
-      "37",
+      "38",
       "40",
-      "41",
+      "42",
       "44",
       "45",
-      "46",
+      "47",
       "49",
-      "50",
+      "51",
       "53",
       "54",
-      "55",
+      "56",
       "58",
       "59",
+      "60",
       "62",
       "63",
-      "64",
+      "65",
       "67",
       "68",
-      "69",
       "71",
       "72",
-      "73",
+      "74",
       "76",
       "77",
-      "78",
+      "79",
       "80",
-      "81",
-      "82",
+      "83",
       "85",
       "86",
-      "87",
+      "88",
       "90",
-      "91",
+      "92",
       "94",
       "95",
-      "96",
+      "97",
       "99"
     ],
     "next_dan_ha_so": [
+      "01",
       "03",
+      "06",
       "08",
       "12",
-      "14",
+      "15",
       "17",
       "21",
-      "23",
       "26",
-      "28",
-      "32",
+      "29",
       "35",
-      "46",
-      "53",
+      "42",
+      "44",
+      "49",
+      "51",
+      "56",
+      "60",
+      "65",
       "67",
-      "69",
-      "73",
-      "78",
-      "85",
-      "87",
-      "91"
+      "85"
     ],
     "scored_next_dan": [
       [
-        "23",
-        18.5
+        "49",
+        21.5
       ],
       [
         "85",
-        16.5
+        18.5
       ],
       [
         "21",
-        15.5
-      ],
-      [
-        "91",
         15.5
       ],
       [
@@ -77025,32 +77203,40 @@
         13.5
       ],
       [
-        "69",
-        12.5
+        "60",
+        13.5
       ],
       [
-        "78",
-        12.5
+        "29",
+        11.5
+      ],
+      [
+        "51",
+        10.5
+      ],
+      [
+        "15",
+        8.5
+      ],
+      [
+        "65",
+        8.5
       ],
       [
         "03",
         7.5
       ],
       [
-        "14",
-        7.0
-      ],
-      [
-        "46",
-        7.0
-      ],
-      [
-        "32",
-        6.0
+        "42",
+        5.0
       ],
       [
         "67",
         5.0
+      ],
+      [
+        "01",
+        4.0
       ],
       [
         "17",
@@ -77061,16 +77247,12 @@
         4.0
       ],
       [
-        "28",
+        "56",
         4.0
       ],
       [
-        "53",
-        4.0
-      ],
-      [
-        "87",
-        4.0
+        "06",
+        2.0
       ],
       [
         "08",
@@ -77081,15 +77263,23 @@
         2.0
       ],
       [
-        "73",
+        "44",
         2.0
       ],
       [
-        "96",
+        "53",
         2.0
       ],
       [
-        "19",
+        "99",
+        2.0
+      ],
+      [
+        "10",
+        1.0
+      ],
+      [
+        "24",
         1.0
       ],
       [
@@ -77097,11 +77287,7 @@
         1.0
       ],
       [
-        "37",
-        1.0
-      ],
-      [
-        "41",
+        "47",
         1.0
       ],
       [
@@ -77113,11 +77299,11 @@
         1.0
       ],
       [
-        "64",
+        "71",
         1.0
       ],
       [
-        "71",
+        "74",
         1.0
       ],
       [
@@ -77125,115 +77311,127 @@
         1.0
       ],
       [
+        "79",
+        1.0
+      ],
+      [
         "80",
         1.0
       ],
       [
-        "82",
+        "92",
+        1.0
+      ],
+      [
+        "94",
+        1.0
+      ],
+      [
+        "97",
         1.0
       ]
     ],
     "num_nhip_full": {
-      "00": 133,
-      "01": 40,
-      "02": 13,
-      "03": 22,
-      "04": 6,
-      "05": 183,
-      "06": 76,
+      "00": 134,
+      "01": 41,
+      "02": 14,
+      "03": 23,
+      "04": 7,
+      "05": 184,
+      "06": 77,
       "07": 999,
-      "08": 68,
-      "09": 49,
-      "10": 130,
-      "11": 96,
-      "12": 9,
-      "13": 108,
-      "14": 31,
-      "15": 20,
-      "16": 3,
-      "17": 37,
-      "18": 56,
-      "19": 146,
-      "20": 4,
-      "21": 12,
-      "22": 77,
-      "23": 1,
-      "24": 263,
-      "25": 23,
-      "26": 30,
-      "27": 325,
-      "28": 44,
-      "29": 27,
-      "30": 293,
+      "08": 69,
+      "09": 50,
+      "10": 131,
+      "11": 97,
+      "12": 10,
+      "13": 109,
+      "14": 32,
+      "15": 21,
+      "16": 4,
+      "17": 38,
+      "18": 57,
+      "19": 147,
+      "20": 5,
+      "21": 13,
+      "22": 78,
+      "23": 2,
+      "24": 264,
+      "25": 24,
+      "26": 31,
+      "27": 326,
+      "28": 45,
+      "29": 28,
+      "30": 294,
       "31": 999,
-      "32": 45,
-      "33": 109,
-      "34": 11,
-      "35": 60,
-      "36": 169,
-      "37": 94,
-      "38": 52,
-      "39": 7,
-      "40": 215,
-      "41": 216,
-      "42": 51,
-      "43": 111,
-      "44": 83,
-      "45": 103,
-      "46": 34,
-      "47": 127,
-      "48": 230,
-      "49": 2,
-      "50": 194,
-      "51": 25,
-      "52": 88,
-      "53": 59,
-      "54": 26,
-      "55": 172,
-      "56": 53,
-      "57": 38,
+      "32": 46,
+      "33": 110,
+      "34": 12,
+      "35": 61,
+      "36": 170,
+      "37": 95,
+      "38": 53,
+      "39": 8,
+      "40": 216,
+      "41": 217,
+      "42": 52,
+      "43": 112,
+      "44": 84,
+      "45": 104,
+      "46": 35,
+      "47": 128,
+      "48": 231,
+      "49": 3,
+      "50": 195,
+      "51": 26,
+      "52": 89,
+      "53": 60,
+      "54": 27,
+      "55": 173,
+      "56": 54,
+      "57": 39,
       "58": 999,
-      "59": 39,
-      "60": 18,
-      "61": 66,
-      "62": 314,
-      "63": 48,
-      "64": 219,
-      "65": 21,
-      "66": 54,
-      "67": 46,
-      "68": 5,
-      "69": 8,
-      "70": 140,
-      "71": 156,
-      "72": 29,
-      "73": 72,
-      "74": 312,
-      "75": 41,
-      "76": 228,
-      "77": 32,
-      "78": 19,
-      "79": 123,
-      "80": 105,
-      "81": 89,
-      "82": 245,
-      "83": 28,
-      "84": 175,
-      "85": 0,
-      "86": 16,
-      "87": 57,
-      "88": 62,
-      "89": 14,
-      "90": 50,
-      "91": 10,
-      "92": 213,
-      "93": 24,
-      "94": 149,
-      "95": 15,
-      "96": 75,
-      "97": 155,
+      "59": 40,
+      "60": 19,
+      "61": 67,
+      "62": 315,
+      "63": 49,
+      "64": 220,
+      "65": 22,
+      "66": 55,
+      "67": 47,
+      "68": 6,
+      "69": 9,
+      "70": 141,
+      "71": 157,
+      "72": 30,
+      "73": 73,
+      "74": 313,
+      "75": 42,
+      "76": 229,
+      "77": 0,
+      "78": 20,
+      "79": 124,
+      "80": 106,
+      "81": 90,
+      "82": 246,
+      "83": 29,
+      "84": 176,
+      "85": 1,
+      "86": 17,
+      "87": 58,
+      "88": 63,
+      "89": 15,
+      "90": 51,
+      "91": 11,
+      "92": 214,
+      "93": 25,
+      "94": 150,
+      "95": 16,
+      "96": 76,
+      "97": 156,
       "98": 999,
-      "99": 86
+      "99": 87
     }
   }
 }
