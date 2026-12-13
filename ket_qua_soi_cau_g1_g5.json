@@ -59,44 +59,18 @@
     ]
   },
   "highlight_positions": {
-    "G7.4_2": {
-      "pos_raw": "G7.4 vị trí 2",
-      "role": "tail",
-      "role_name": "Đuôi",
-      "tag_label": "Đuôi",
-      "digit": "1",
-      "cycle": 1,
-      "cycle_suffix": "Đuôi",
-      "category": "Theo dõi",
-      "label": "Cầu Đuôi (1d)",
-      "color_type": "role_tail",
-      "tooltip": "G7.4 vị trí 2: Cầu Đuôi 1 (Bóng 6) | Chu kỳ ăn 1 ngày"
-    },
-    "G5.1_3": {
-      "pos_raw": "G5.1 vị trí 3",
-      "role": "head",
-      "role_name": "Đầu",
-      "tag_label": "Đầu",
-      "digit": "7",
-      "cycle": 2,
-      "cycle_suffix": "Đầu",
-      "category": "Lót",
-      "label": "Cầu Đầu (2d)",
-      "color_type": "role_head",
-      "tooltip": "G5.1 vị trí 3: Cầu Đầu 7 (Bóng 2) | Chu kỳ ăn 2 ngày"
-    },
-    "GDB_1": {
-      "pos_raw": "GDB vị trí 1",
+    "G7.1_1": {
+      "pos_raw": "G7.1 vị trí 1",
       "role": "both",
       "role_name": "Đầu + Đuôi",
       "tag_label": "Đ+Đ",
-      "digit": "8",
+      "digit": "0",
       "cycle": 2,
       "cycle_suffix": "Đ+Đ",
       "category": "Lót",
       "label": "Cầu Đầu & Đuôi (2d)",
       "color_type": "role_both",
-      "tooltip": "GDB vị trí 1: Chữ số 8 | Vừa báo Cầu Đầu (2d) vừa báo Cầu Đuôi (1d)"
+      "tooltip": "G7.1 vị trí 1: Chữ số 0 | Vừa báo Cầu Đầu (2d) vừa báo Cầu Đuôi (1d)"
     },
     "G6.3_2": {
       "pos_raw": "G6.3 vị trí 2",
@@ -111,31 +85,18 @@
       "color_type": "role_both",
       "tooltip": "G6.3 vị trí 2: Chữ số 8 | Vừa báo Cầu Đầu (2d) vừa báo Cầu Đuôi (1d)"
     },
-    "GDB_5": {
-      "pos_raw": "GDB vị trí 5",
-      "role": "both",
-      "role_name": "Đầu + Đuôi",
-      "tag_label": "Đ+Đ",
+    "G7.4_2": {
+      "pos_raw": "G7.4 vị trí 2",
+      "role": "tail",
+      "role_name": "Đuôi",
+      "tag_label": "Đuôi",
       "digit": "1",
-      "cycle": 2,
-      "cycle_suffix": "Đ+Đ",
+      "cycle": 1,
+      "cycle_suffix": "Đuôi",
       "category": "Theo dõi",
-      "label": "Cầu Đầu & Đuôi (2d)",
-      "color_type": "role_both",
-      "tooltip": "GDB vị trí 5: Chữ số 1 | Vừa báo Cầu Đầu (1d) vừa báo Cầu Đuôi (2d)"
-    },
-    "G3.5_4": {
-      "pos_raw": "G3.5 vị trí 4",
-      "role": "both",
-      "role_name": "Đầu + Đuôi",
-      "tag_label": "Đ+Đ",
-      "digit": "2",
-      "cycle": 2,
-      "cycle_suffix": "Đ+Đ",
-      "category": "Theo dõi",
-      "label": "Cầu Đầu & Đuôi (2d)",
-      "color_type": "role_both",
-      "tooltip": "G3.5 vị trí 4: Chữ số 2 | Vừa báo Cầu Đầu (1d) vừa báo Cầu Đuôi (2d)"
+      "label": "Cầu Đuôi (1d)",
+      "color_type": "role_tail",
+      "tooltip": "G7.4 vị trí 2: Cầu Đuôi 1 (Bóng 6) | Chu kỳ ăn 1 ngày"
     },
     "G3.6_3": {
       "pos_raw": "G3.6 vị trí 3",
@@ -150,19 +111,6 @@
       "color_type": "role_both",
       "tooltip": "G3.6 vị trí 3: Chữ số 9 | Vừa báo Cầu Đầu (1d) vừa báo Cầu Đuôi (2d)"
     },
-    "G5.1_4": {
-      "pos_raw": "G5.1 vị trí 4",
-      "role": "both",
-      "role_name": "Đầu + Đuôi",
-      "tag_label": "Đ+Đ",
-      "digit": "9",
-      "cycle": 2,
-      "cycle_suffix": "Đ+Đ",
-      "category": "Theo dõi",
-      "label": "Cầu Đầu & Đuôi (2d)",
-      "color_type": "role_both",
-      "tooltip": "G5.1 vị trí 4: Chữ số 9 | Vừa báo Cầu Đầu (1d) vừa báo Cầu Đuôi (2d)"
-    },
     "G7.4_1": {
       "pos_raw": "G7.4 vị trí 1",
       "role": "both",
@@ -176,18 +124,70 @@
       "color_type": "role_both",
       "tooltip": "G7.4 vị trí 1: Chữ số 3 | Vừa báo Cầu Đầu (3d) vừa báo Cầu Đuôi (1d)"
     },
-    "G7.1_1": {
-      "pos_raw": "G7.1 vị trí 1",
+    "GDB_1": {
+      "pos_raw": "GDB vị trí 1",
       "role": "both",
       "role_name": "Đầu + Đuôi",
       "tag_label": "Đ+Đ",
-      "digit": "0",
+      "digit": "8",
       "cycle": 2,
       "cycle_suffix": "Đ+Đ",
       "category": "Lót",
       "label": "Cầu Đầu & Đuôi (2d)",
       "color_type": "role_both",
-      "tooltip": "G7.1 vị trí 1: Chữ số 0 | Vừa báo Cầu Đầu (2d) vừa báo Cầu Đuôi (1d)"
+      "tooltip": "GDB vị trí 1: Chữ số 8 | Vừa báo Cầu Đầu (2d) vừa báo Cầu Đuôi (1d)"
+    },
+    "G3.5_4": {
+      "pos_raw": "G3.5 vị trí 4",
+      "role": "both",
+      "role_name": "Đầu + Đuôi",
+      "tag_label": "Đ+Đ",
+      "digit": "2",
+      "cycle": 2,
+      "cycle_suffix": "Đ+Đ",
+      "category": "Theo dõi",
+      "label": "Cầu Đầu & Đuôi (2d)",
+      "color_type": "role_both",
+      "tooltip": "G3.5 vị trí 4: Chữ số 2 | Vừa báo Cầu Đầu (1d) vừa báo Cầu Đuôi (2d)"
+    },
+    "G5.1_3": {
+      "pos_raw": "G5.1 vị trí 3",
+      "role": "head",
+      "role_name": "Đầu",
+      "tag_label": "Đầu",
+      "digit": "7",
+      "cycle": 2,
+      "cycle_suffix": "Đầu",
+      "category": "Lót",
+      "label": "Cầu Đầu (2d)",
+      "color_type": "role_head",
+      "tooltip": "G5.1 vị trí 3: Cầu Đầu 7 (Bóng 2) | Chu kỳ ăn 2 ngày"
+    },
+    "G5.1_4": {
+      "pos_raw": "G5.1 vị trí 4",
+      "role": "both",
+      "role_name": "Đầu + Đuôi",
+      "tag_label": "Đ+Đ",
+      "digit": "9",
+      "cycle": 2,
+      "cycle_suffix": "Đ+Đ",
+      "category": "Theo dõi",
+      "label": "Cầu Đầu & Đuôi (2d)",
+      "color_type": "role_both",
+      "tooltip": "G5.1 vị trí 4: Chữ số 9 | Vừa báo Cầu Đầu (1d) vừa báo Cầu Đuôi (2d)"
+    },
+    "GDB_5": {
+      "pos_raw": "GDB vị trí 5",
+      "role": "both",
+      "role_name": "Đầu + Đuôi",
+      "tag_label": "Đ+Đ",
+      "digit": "1",
+      "cycle": 2,
+      "cycle_suffix": "Đ+Đ",
+      "category": "Theo dõi",
+      "label": "Cầu Đầu & Đuôi (2d)",
+      "color_type": "role_both",
+      "tooltip": "GDB vị trí 5: Chữ số 1 | Vừa báo Cầu Đầu (1d) vừa báo Cầu Đuôi (2d)"
     }
   },
   "filled_count": 27,
