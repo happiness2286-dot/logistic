@@ -303,12 +303,55 @@
       "ty_le_bach_thu": 11.7,
       "trung_tu_thu": 12,
       "ty_le_tu_thu": 20.0,
-      "trung_dan_9": 24,
-      "ty_le_dan_9": 40.0,
+      "trung_dan_9": 23,
+      "ty_le_dan_9": 38.3,
       "trung_lot": 44,
       "ty_le_lot": 73.3
     },
     "lich_su": [
+      {
+        "ngay": "13/12/2026",
+        "de": "08",
+        "top1": "38",
+        "song_thu": [
+          "38",
+          "83"
+        ],
+        "top4": [
+          "38",
+          "20",
+          "13",
+          "39"
+        ],
+        "dan_9": [
+          "13",
+          "20",
+          "25",
+          "27",
+          "34",
+          "38",
+          "39",
+          "81",
+          "89"
+        ],
+        "dan_9_dao": [
+          "31",
+          "02",
+          "52",
+          "72",
+          "43",
+          "83",
+          "93",
+          "18",
+          "98"
+        ],
+        "hit_bt_exact": false,
+        "hit_song_thu": false,
+        "hit_tu_thu": false,
+        "hit_dan_9": false,
+        "ket_qua": "trung_lot",
+        "ghi_chu": "🛡️ Trúng Dàn Số Lót N1 [08]"
+      },
       {
         "ngay": "12/12/2026",
         "de": "11",
@@ -2845,49 +2888,6 @@
         "hit_dan_9": false,
         "ket_qua": "truot_truc_tiep",
         "ghi_chu": "Trượt kỳ quay ❌"
-      },
-      {
-        "ngay": "14/10/2026",
-        "de": "59",
-        "top1": "37",
-        "song_thu": [
-          "37",
-          "73"
-        ],
-        "top4": [
-          "37",
-          "43",
-          "39",
-          "27"
-        ],
-        "dan_9": [
-          "13",
-          "17",
-          "27",
-          "37",
-          "39",
-          "43",
-          "52",
-          "59",
-          "61"
-        ],
-        "dan_9_dao": [
-          "31",
-          "71",
-          "72",
-          "73",
-          "93",
-          "34",
-          "25",
-          "95",
-          "16"
-        ],
-        "hit_bt_exact": false,
-        "hit_song_thu": false,
-        "hit_tu_thu": false,
-        "hit_dan_9": true,
-        "ket_qua": "trung_dan_9",
-        "ghi_chu": "⭐ Trúng Dàn 9 Số & Đảo [59]"
       }
     ]
   },
@@ -2899,9 +2899,17 @@
       "ty_le_trung": 60.0,
       "ty_le_truot": 40.0,
       "dan_tb": 45.5,
-      "chuoi_thong": 1
+      "chuoi_thong": 2
     },
     "lich_su": [
+      {
+        "stt": 61,
+        "ngay": "13/12/2026",
+        "de": "08",
+        "so_luong": 45,
+        "ket_qua": "trung",
+        "ghi_chu": "Trúng Đề 08 ✅ (Dàn 45 số)"
+      },
       {
         "stt": 60,
         "ngay": "12/12/2026",
@@ -3373,14 +3381,6 @@
         "so_luong": 45,
         "ket_qua": "truot",
         "ghi_chu": "Trượt Đề 66 ❌ (45 số)"
-      },
-      {
-        "stt": 1,
-        "ngay": "14/10/2026",
-        "de": "59",
-        "so_luong": 46,
-        "ket_qua": "trung",
-        "ghi_chu": "Trúng Đề 59 ✅ (Dàn 46 số)"
       }
     ]
   }
