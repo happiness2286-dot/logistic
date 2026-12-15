@@ -2894,12 +2894,12 @@
   "dan_tinh_tuy_ngay_1": {
     "tong_quan": {
       "tong_ngay": 60,
-      "trung": 35,
-      "truot": 25,
-      "ty_le_trung": 58.3,
-      "ty_le_truot": 41.7,
+      "trung": 36,
+      "truot": 24,
+      "ty_le_trung": 60.0,
+      "ty_le_truot": 40.0,
       "dan_tb": 45.5,
-      "chuoi_thong": 0
+      "chuoi_thong": 1
     },
     "lich_su": [
       {
@@ -3381,14 +3381,6 @@
         "so_luong": 46,
         "ket_qua": "truot",
         "ghi_chu": "Trượt Đề 56 ❌ (46 số)"
-      },
-      {
-        "stt": 1,
-        "ngay": "15/10/2026",
-        "de": "66",
-        "so_luong": 45,
-        "ket_qua": "truot",
-        "ghi_chu": "Trượt Đề 66 ❌ (45 số)"
       }
     ]
   }
