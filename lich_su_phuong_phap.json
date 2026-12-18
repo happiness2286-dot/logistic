@@ -301,14 +301,57 @@
       "ty_le_bach_thu_goc": 10.0,
       "trung_bach_thu": 8,
       "ty_le_bach_thu": 13.3,
-      "trung_tu_thu": 13,
-      "ty_le_tu_thu": 21.7,
-      "trung_dan_9": 24,
-      "ty_le_dan_9": 40.0,
+      "trung_tu_thu": 12,
+      "ty_le_tu_thu": 20.0,
+      "trung_dan_9": 23,
+      "ty_le_dan_9": 38.3,
       "trung_lot": 45,
       "ty_le_lot": 75.0
     },
     "lich_su": [
+      {
+        "ngay": "18/12/2026",
+        "de": "03",
+        "top1": "65",
+        "song_thu": [
+          "65",
+          "56"
+        ],
+        "top4": [
+          "65",
+          "12",
+          "85",
+          "54"
+        ],
+        "dan_9": [
+          "12",
+          "15",
+          "24",
+          "54",
+          "59",
+          "65",
+          "68",
+          "71",
+          "85"
+        ],
+        "dan_9_dao": [
+          "21",
+          "51",
+          "42",
+          "45",
+          "95",
+          "56",
+          "86",
+          "17",
+          "58"
+        ],
+        "hit_bt_exact": false,
+        "hit_song_thu": false,
+        "hit_tu_thu": false,
+        "hit_dan_9": false,
+        "ket_qua": "trung_lot",
+        "ghi_chu": "🛡️ Trúng Dàn Số Lót N1 [03]"
+      },
       {
         "ngay": "17/12/2026",
         "de": "37",
@@ -2845,63 +2888,28 @@
         "hit_dan_9": false,
         "ket_qua": "truot_truc_tiep",
         "ghi_chu": "Trượt kỳ quay ❌"
-      },
-      {
-        "ngay": "18/10/2026",
-        "de": "42",
-        "top1": "15",
-        "song_thu": [
-          "15",
-          "51"
-        ],
-        "top4": [
-          "15",
-          "12",
-          "56",
-          "42"
-        ],
-        "dan_9": [
-          "06",
-          "12",
-          "15",
-          "17",
-          "35",
-          "42",
-          "54",
-          "56",
-          "62"
-        ],
-        "dan_9_dao": [
-          "60",
-          "21",
-          "51",
-          "71",
-          "53",
-          "24",
-          "45",
-          "65",
-          "26"
-        ],
-        "hit_bt_exact": false,
-        "hit_song_thu": false,
-        "hit_tu_thu": true,
-        "hit_dan_9": true,
-        "ket_qua": "trung_tu_thu",
-        "ghi_chu": "🔥 Trúng Tứ Thủ Top 4 [42]"
       }
     ]
   },
   "dan_tinh_tuy_ngay_1": {
     "tong_quan": {
       "tong_ngay": 60,
-      "trung": 36,
-      "truot": 24,
-      "ty_le_trung": 60.0,
-      "ty_le_truot": 40.0,
+      "trung": 37,
+      "truot": 23,
+      "ty_le_trung": 61.7,
+      "ty_le_truot": 38.3,
       "dan_tb": 45.5,
-      "chuoi_thong": 1
+      "chuoi_thong": 2
     },
     "lich_su": [
+      {
+        "stt": 61,
+        "ngay": "18/12/2026",
+        "de": "03",
+        "so_luong": 46,
+        "ket_qua": "trung",
+        "ghi_chu": "Trúng Đề 03 ✅ (Dàn 46 số)"
+      },
       {
         "stt": 60,
         "ngay": "17/12/2026",
@@ -3373,14 +3381,6 @@
         "so_luong": 45,
         "ket_qua": "trung",
         "ghi_chu": "Trúng Đề 09 ✅ (Dàn 45 số)"
-      },
-      {
-        "stt": 1,
-        "ngay": "19/10/2026",
-        "de": "90",
-        "so_luong": 45,
-        "ket_qua": "truot",
-        "ghi_chu": "Trượt Đề 90 ❌ (45 số)"
       }
     ]
   }
