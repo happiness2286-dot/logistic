@@ -297,18 +297,61 @@
   "soi_truc_tiep": {
     "tong_quan": {
       "tong_ngay": 60,
-      "trung_bach_thu_goc": 6,
-      "ty_le_bach_thu_goc": 10.0,
-      "trung_bach_thu": 8,
-      "ty_le_bach_thu": 13.3,
-      "trung_tu_thu": 12,
-      "ty_le_tu_thu": 20.0,
-      "trung_dan_9": 22,
-      "ty_le_dan_9": 36.7,
-      "trung_lot": 46,
-      "ty_le_lot": 76.7
+      "trung_bach_thu_goc": 5,
+      "ty_le_bach_thu_goc": 8.3,
+      "trung_bach_thu": 7,
+      "ty_le_bach_thu": 11.7,
+      "trung_tu_thu": 11,
+      "ty_le_tu_thu": 18.3,
+      "trung_dan_9": 21,
+      "ty_le_dan_9": 35.0,
+      "trung_lot": 45,
+      "ty_le_lot": 75.0
     },
     "lich_su": [
+      {
+        "ngay": "24/12/2026",
+        "de": "56",
+        "top1": "54",
+        "song_thu": [
+          "54",
+          "45"
+        ],
+        "top4": [
+          "54",
+          "08",
+          "68",
+          "04"
+        ],
+        "dan_9": [
+          "03",
+          "04",
+          "08",
+          "35",
+          "54",
+          "59",
+          "67",
+          "68",
+          "85"
+        ],
+        "dan_9_dao": [
+          "30",
+          "40",
+          "80",
+          "53",
+          "45",
+          "95",
+          "76",
+          "86",
+          "58"
+        ],
+        "hit_bt_exact": false,
+        "hit_song_thu": false,
+        "hit_tu_thu": false,
+        "hit_dan_9": false,
+        "ket_qua": "truot_truc_tiep",
+        "ghi_chu": "Trượt kỳ quay ❌"
+      },
       {
         "ngay": "23/12/2026",
         "de": "22",
@@ -2845,49 +2888,6 @@
         "hit_dan_9": false,
         "ket_qua": "trung_lot",
         "ghi_chu": "🛡️ Trúng Dàn Số Lót N1 [28]"
-      },
-      {
-        "ngay": "24/10/2026",
-        "de": "32",
-        "top1": "32",
-        "song_thu": [
-          "32",
-          "23"
-        ],
-        "top4": [
-          "32",
-          "12",
-          "67",
-          "26"
-        ],
-        "dan_9": [
-          "08",
-          "12",
-          "16",
-          "17",
-          "26",
-          "32",
-          "67",
-          "69",
-          "94"
-        ],
-        "dan_9_dao": [
-          "80",
-          "21",
-          "61",
-          "71",
-          "62",
-          "23",
-          "76",
-          "96",
-          "49"
-        ],
-        "hit_bt_exact": true,
-        "hit_song_thu": true,
-        "hit_tu_thu": true,
-        "hit_dan_9": true,
-        "ket_qua": "trung_bach_thu",
-        "ghi_chu": "👑 Trúng Bạch Thủ Top 1 [32]"
       }
     ]
   },
@@ -2902,6 +2902,14 @@
       "chuoi_thong": 0
     },
     "lich_su": [
+      {
+        "stt": 61,
+        "ngay": "24/12/2026",
+        "de": "56",
+        "so_luong": 45,
+        "ket_qua": "truot",
+        "ghi_chu": "Trượt Đề 56 ❌ (45 số)"
+      },
       {
         "stt": 60,
         "ngay": "23/12/2026",
@@ -3373,14 +3381,6 @@
         "so_luong": 46,
         "ket_qua": "trung",
         "ghi_chu": "Trúng Đề 21 ✅ (Dàn 46 số)"
-      },
-      {
-        "stt": 1,
-        "ngay": "25/10/2026",
-        "de": "28",
-        "so_luong": 45,
-        "ket_qua": "truot",
-        "ghi_chu": "Trượt Đề 28 ❌ (45 số)"
       }
     ]
   }
