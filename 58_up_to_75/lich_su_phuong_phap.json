@@ -303,12 +303,54 @@
       "ty_le_bach_thu": 11.7,
       "trung_tu_thu": 11,
       "ty_le_tu_thu": 18.3,
-      "trung_dan_9": 20,
-      "ty_le_dan_9": 33.3,
-      "trung_lot": 44,
-      "ty_le_lot": 73.3
+      "trung_dan_9": 19,
+      "ty_le_dan_9": 31.7,
+      "trung_lot": 43,
+      "ty_le_lot": 71.7
     },
     "lich_su": [
+      {
+        "ngay": "28/12/2026",
+        "de": "76",
+        "top1": "37",
+        "song_thu": [
+          "37",
+          "73"
+        ],
+        "top4": [
+          "37",
+          "86",
+          "04",
+          "36"
+        ],
+        "dan_9": [
+          "02",
+          "04",
+          "11",
+          "16",
+          "36",
+          "37",
+          "39",
+          "59",
+          "86"
+        ],
+        "dan_9_dao": [
+          "20",
+          "40",
+          "61",
+          "63",
+          "73",
+          "93",
+          "95",
+          "68"
+        ],
+        "hit_bt_exact": false,
+        "hit_song_thu": false,
+        "hit_tu_thu": false,
+        "hit_dan_9": false,
+        "ket_qua": "truot_truc_tiep",
+        "ghi_chu": "Trượt kỳ quay ❌"
+      },
       {
         "ngay": "27/12/2026",
         "de": "68",
@@ -2845,49 +2887,6 @@
         "hit_dan_9": false,
         "ket_qua": "truot_truc_tiep",
         "ghi_chu": "Trượt kỳ quay ❌"
-      },
-      {
-        "ngay": "27/10/2026",
-        "de": "91",
-        "top1": "42",
-        "song_thu": [
-          "42",
-          "24"
-        ],
-        "top4": [
-          "42",
-          "96",
-          "39",
-          "61"
-        ],
-        "dan_9": [
-          "14",
-          "19",
-          "28",
-          "32",
-          "39",
-          "42",
-          "50",
-          "61",
-          "96"
-        ],
-        "dan_9_dao": [
-          "41",
-          "91",
-          "82",
-          "23",
-          "93",
-          "24",
-          "05",
-          "16",
-          "69"
-        ],
-        "hit_bt_exact": false,
-        "hit_song_thu": false,
-        "hit_tu_thu": false,
-        "hit_dan_9": true,
-        "ket_qua": "trung_dan_9",
-        "ghi_chu": "⭐ Trúng Dàn 9 Số & Đảo [91]"
       }
     ]
   },
@@ -2898,10 +2897,18 @@
       "truot": 26,
       "ty_le_trung": 56.7,
       "ty_le_truot": 43.3,
-      "dan_tb": 45.5,
+      "dan_tb": 45.6,
       "chuoi_thong": 0
     },
     "lich_su": [
+      {
+        "stt": 61,
+        "ngay": "28/12/2026",
+        "de": "76",
+        "so_luong": 47,
+        "ket_qua": "truot",
+        "ghi_chu": "Trượt Đề 76 ❌ (47 số)"
+      },
       {
         "stt": 60,
         "ngay": "27/12/2026",
@@ -3373,14 +3380,6 @@
         "so_luong": 45,
         "ket_qua": "trung",
         "ghi_chu": "Trúng Đề 59 ✅ (Dàn 45 số)"
-      },
-      {
-        "stt": 1,
-        "ngay": "29/10/2026",
-        "de": "01",
-        "so_luong": 44,
-        "ket_qua": "truot",
-        "ghi_chu": "Trượt Đề 01 ❌ (44 số)"
       }
     ]
   }
