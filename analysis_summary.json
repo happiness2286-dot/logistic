@@ -447,9 +447,9 @@
     "goc_hits": 84,
     "inter_hits": 175,
     "stl_goc_hits": 138,
-    "stl_goc_total_nhay": 176,
-    "goc_lo_total_nhay": 2011,
-    "inter_lo_total_nhay": 4861,
+    "stl_goc_total_nhay": 173,
+    "goc_lo_total_nhay": 1998,
+    "inter_lo_total_nhay": 4825,
     "total_evals": 360
   },
   "overall_g7_stats": {
@@ -8387,9 +8387,9 @@
       "hit_goc": "TRÚNG",
       "hit_inter": "KHÔNG",
       "stl_goc_pair": "85 - 58",
-      "hit_stl_goc": "4 nháy 🎯",
-      "hit_goc_lo": "26 nháy",
-      "hit_inter_lo": "50 nháy"
+      "hit_stl_goc": "1 nháy 🎯",
+      "hit_goc_lo": "13 nháy",
+      "hit_inter_lo": "14 nháy"
     }
   ],
   "g7_lo_predictions": {
@@ -8397,9 +8397,9 @@
     "btl_goc_next": "97",
     "stl_goc_hits": 138,
     "stl_goc_rate": 38.33,
-    "stl_goc_total_nhay": 176,
-    "goc_lo_total_nhay": 2011,
-    "inter_lo_total_nhay": 4861,
+    "stl_goc_total_nhay": 173,
+    "goc_lo_total_nhay": 1998,
+    "inter_lo_total_nhay": 4825,
     "top_lo_g7_moc_chung": [
       {
         "number": "22",
