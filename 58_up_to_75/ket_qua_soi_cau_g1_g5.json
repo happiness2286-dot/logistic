@@ -59,18 +59,44 @@
     ]
   },
   "highlight_positions": {
-    "G3.5_3": {
-      "pos_raw": "G3.5 vị trí 3",
+    "G4.2_1": {
+      "pos_raw": "G4.2 vị trí 1",
+      "role": "head",
+      "role_name": "Đầu",
+      "tag_label": "Đầu",
+      "digit": "7",
+      "cycle": 1,
+      "cycle_suffix": "Đầu",
+      "category": "Theo dõi",
+      "label": "Cầu Đầu (1d)",
+      "color_type": "role_head",
+      "tooltip": "G4.2 vị trí 1: Cầu Đầu 7 (Bóng 2) | Chu kỳ ăn 1 ngày"
+    },
+    "G3.4_1": {
+      "pos_raw": "G3.4 vị trí 1",
       "role": "tail",
       "role_name": "Đuôi",
       "tag_label": "Đuôi",
-      "digit": "3",
-      "cycle": 3,
+      "digit": "7",
+      "cycle": 1,
       "cycle_suffix": "Đuôi",
-      "category": "Chỉ đạo",
-      "label": "Cầu Đuôi (3d)",
+      "category": "Theo dõi",
+      "label": "Cầu Đuôi (1d)",
       "color_type": "role_tail",
-      "tooltip": "G3.5 vị trí 3: Cầu Đuôi 3 (Bóng 8) | Chu kỳ ăn 3 ngày"
+      "tooltip": "G3.4 vị trí 1: Cầu Đuôi 7 (Bóng 2) | Chu kỳ ăn 1 ngày"
+    },
+    "G5.6_1": {
+      "pos_raw": "G5.6 vị trí 1",
+      "role": "head",
+      "role_name": "Đầu",
+      "tag_label": "Đầu",
+      "digit": "9",
+      "cycle": 1,
+      "cycle_suffix": "Đầu",
+      "category": "Theo dõi",
+      "label": "Cầu Đầu (1d)",
+      "color_type": "role_head",
+      "tooltip": "G5.6 vị trí 1: Cầu Đầu 9 (Bóng 4) | Chu kỳ ăn 1 ngày"
     },
     "G7.1_1": {
       "pos_raw": "G7.1 vị trí 1",
@@ -85,32 +111,6 @@
       "color_type": "role_head",
       "tooltip": "G7.1 vị trí 1: Cầu Đầu 8 (Bóng 3) | Chu kỳ ăn 2 ngày"
     },
-    "G5.4_2": {
-      "pos_raw": "G5.4 vị trí 2",
-      "role": "tail",
-      "role_name": "Đuôi",
-      "tag_label": "Đuôi",
-      "digit": "6",
-      "cycle": 1,
-      "cycle_suffix": "Đuôi",
-      "category": "Theo dõi",
-      "label": "Cầu Đuôi (1d)",
-      "color_type": "role_tail",
-      "tooltip": "G5.4 vị trí 2: Cầu Đuôi 6 (Bóng 1) | Chu kỳ ăn 1 ngày"
-    },
-    "G4.2_1": {
-      "pos_raw": "G4.2 vị trí 1",
-      "role": "head",
-      "role_name": "Đầu",
-      "tag_label": "Đầu",
-      "digit": "7",
-      "cycle": 1,
-      "cycle_suffix": "Đầu",
-      "category": "Theo dõi",
-      "label": "Cầu Đầu (1d)",
-      "color_type": "role_head",
-      "tooltip": "G4.2 vị trí 1: Cầu Đầu 7 (Bóng 2) | Chu kỳ ăn 1 ngày"
-    },
     "G3.2_5": {
       "pos_raw": "G3.2 vị trí 5",
       "role": "head",
@@ -123,45 +123,6 @@
       "label": "Cầu Đầu (1d)",
       "color_type": "role_head",
       "tooltip": "G3.2 vị trí 5: Cầu Đầu 5 (Bóng 0) | Chu kỳ ăn 1 ngày"
-    },
-    "G2.2_1": {
-      "pos_raw": "G2.2 vị trí 1",
-      "role": "tail",
-      "role_name": "Đuôi",
-      "tag_label": "Đuôi",
-      "digit": "0",
-      "cycle": 1,
-      "cycle_suffix": "Đuôi",
-      "category": "Theo dõi",
-      "label": "Cầu Đuôi (1d)",
-      "color_type": "role_tail",
-      "tooltip": "G2.2 vị trí 1: Cầu Đuôi 0 (Bóng 5) | Chu kỳ ăn 1 ngày"
-    },
-    "G5.6_1": {
-      "pos_raw": "G5.6 vị trí 1",
-      "role": "head",
-      "role_name": "Đầu",
-      "tag_label": "Đầu",
-      "digit": "9",
-      "cycle": 1,
-      "cycle_suffix": "Đầu",
-      "category": "Chỉ đạo",
-      "label": "Cầu Đầu (3d)",
-      "color_type": "role_head",
-      "tooltip": "G5.6 vị trí 1: Cầu Đầu 9 (Bóng 4) | Chu kỳ ăn 1 ngày"
-    },
-    "GDB_1": {
-      "pos_raw": "GDB vị trí 1",
-      "role": "tail",
-      "role_name": "Đuôi",
-      "tag_label": "Đuôi",
-      "digit": "9",
-      "cycle": 1,
-      "cycle_suffix": "Đuôi",
-      "category": "Theo dõi",
-      "label": "Cầu Đuôi (1d)",
-      "color_type": "role_tail",
-      "tooltip": "GDB vị trí 1: Cầu Đuôi 9 (Bóng 4) | Chu kỳ ăn 1 ngày"
     },
     "G3.5_2": {
       "pos_raw": "G3.5 vị trí 2",
@@ -176,18 +137,57 @@
       "color_type": "role_head",
       "tooltip": "G3.5 vị trí 2: Cầu Đầu 6 (Bóng 1) | Chu kỳ ăn 1 ngày"
     },
-    "G3.4_1": {
-      "pos_raw": "G3.4 vị trí 1",
+    "GDB_1": {
+      "pos_raw": "GDB vị trí 1",
       "role": "tail",
       "role_name": "Đuôi",
       "tag_label": "Đuôi",
-      "digit": "7",
+      "digit": "9",
       "cycle": 1,
       "cycle_suffix": "Đuôi",
       "category": "Theo dõi",
       "label": "Cầu Đuôi (1d)",
       "color_type": "role_tail",
-      "tooltip": "G3.4 vị trí 1: Cầu Đuôi 7 (Bóng 2) | Chu kỳ ăn 1 ngày"
+      "tooltip": "GDB vị trí 1: Cầu Đuôi 9 (Bóng 4) | Chu kỳ ăn 1 ngày"
+    },
+    "G3.5_3": {
+      "pos_raw": "G3.5 vị trí 3",
+      "role": "tail",
+      "role_name": "Đuôi",
+      "tag_label": "Đuôi",
+      "digit": "3",
+      "cycle": 3,
+      "cycle_suffix": "Đuôi",
+      "category": "Chỉ đạo",
+      "label": "Cầu Đuôi (3d)",
+      "color_type": "role_tail",
+      "tooltip": "G3.5 vị trí 3: Cầu Đuôi 3 (Bóng 8) | Chu kỳ ăn 3 ngày"
+    },
+    "G5.4_2": {
+      "pos_raw": "G5.4 vị trí 2",
+      "role": "tail",
+      "role_name": "Đuôi",
+      "tag_label": "Đuôi",
+      "digit": "6",
+      "cycle": 1,
+      "cycle_suffix": "Đuôi",
+      "category": "Theo dõi",
+      "label": "Cầu Đuôi (1d)",
+      "color_type": "role_tail",
+      "tooltip": "G5.4 vị trí 2: Cầu Đuôi 6 (Bóng 1) | Chu kỳ ăn 1 ngày"
+    },
+    "G2.2_1": {
+      "pos_raw": "G2.2 vị trí 1",
+      "role": "tail",
+      "role_name": "Đuôi",
+      "tag_label": "Đuôi",
+      "digit": "0",
+      "cycle": 1,
+      "cycle_suffix": "Đuôi",
+      "category": "Theo dõi",
+      "label": "Cầu Đuôi (1d)",
+      "color_type": "role_tail",
+      "tooltip": "G2.2 vị trí 1: Cầu Đuôi 0 (Bóng 5) | Chu kỳ ăn 1 ngày"
     }
   },
   "filled_count": 27,
